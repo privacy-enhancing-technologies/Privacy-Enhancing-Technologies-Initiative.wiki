@@ -1,4 +1,6 @@
-Welcome to the pet wiki!
+Welcome to the pet wiki! LF PET Initiative is Privacy Enhancing Technologies initiated by The Linux Foundation and maintained by the  community.
+
+Linux Foundation Privacy Enhancing Technologies (PET) Initiative
 
 [Technical Charter Draft](https://docs.google.com/open?id=11fBWEuXaoclo5EtK8_ZWtY9JVB_ISA31v66HEKtyubU)
 
