@@ -1,6 +1,6 @@
 Technical meeting #1
 
-Next Meeting: Thursday, June 12th, 10:00 America/Los_Angeles
+Next Meeting: Wednesday, June 11th, 10:00 America/Los_Angeles
 
 Repeats: Every 14 days at 10:00 America/Los_Angeles
 
