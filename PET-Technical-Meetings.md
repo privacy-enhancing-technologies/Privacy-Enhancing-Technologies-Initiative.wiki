@@ -9,7 +9,7 @@ Agenda:
 1. Recap the LF PET Initiative governance documentation, Tina Tsou, 10 mins, https://docs.google.com/document/d/1cfToNLRbOSf3n_tLMuEkCVUqzErYy-FhnROTNkjlDAI/edit?tab=t.0
 2. Problem statement, Mingshen Sun, 20 mins 
 3. Shadow AI, Dineshwar Sahni, Visa, 10 mins
-3. BoF in OSS NA, Tina Tsou, 10 mins
+3. BoF in OSS NA, Tina Tsou, 10 mins, https://github.com/lfpet/pet/wiki/PET-Events
 4. Open discussion, all, 10 mins
 
 Ways to join meeting:
