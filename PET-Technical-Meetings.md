@@ -40,7 +40,7 @@ Tina Tsou, TikTok
 
 Dineshwar Sahni, Visa
 
-Emanuele Ragnoli
+Emanuele Ragnoli, Provably
 
 Frank Berry, ITPulsBrand
 
