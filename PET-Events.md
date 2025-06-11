@@ -20,3 +20,7 @@ Each of these themes – open collaboration, privacy-preserving analytics, secur
 **Scheduled Time**
 
 Tuesday 6/24 slot from 3:05-3:45 PM. 
+
+**Venue**
+
+Denver, during Open Source Summit North America
