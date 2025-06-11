@@ -35,6 +35,7 @@ Meeting Passcode: 002318
 [International numbers](https://zoom.us/u/alwnPIaVT)
 
 **Participants**:
+
 Tina Tsou, TikTok
 
 Dineshwar Sahni, Visa
