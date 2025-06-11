@@ -36,12 +36,21 @@ Meeting Passcode: 002318
 
 **Participants**:
 Tina Tsou, TikTok
+
 Dineshwar Sahni, Visa
+
 Emanuele Ragnoli
+
 Frank Berry, ITPulsBrand
+
 Frankie Berry, CopperLanterns
+
 Heng Yin, UC Riverside
+
 Mingshen Sun, TikTok
+
 Ori Shadmon, AnyLog
+
 Ning Bao, TikTok
+
 Zhou Li, UC Irwin
