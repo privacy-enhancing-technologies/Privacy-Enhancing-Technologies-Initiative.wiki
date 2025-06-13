@@ -17,10 +17,6 @@ Each of these themes – open collaboration, privacy-preserving analytics, secur
 
 **Privacy-Enhancing Tech (PET) Initiative BoF – Community Collaboration for Data Privacy**
 
-**Scheduled Time**
+**Scheduled Time and Venue**
 
-Tuesday 6/24 slot from 3:05-3:45 PM. 
-
-**Venue**
-
-Denver, during Open Source Summit North America
+Our BoF "Privacy Enhancing Technologies" has been scheduled for [Tuesday June 24 3:05pm - 3:45pm](https://sched.co/264qW) at Table 1. Unconference Sessions will take place in Bluebird Ballroom 2H. As a reminder, sessions will be set up in a round table format to encourage discussion. There will be no AV—only a flip chart will be provided.
