@@ -55,3 +55,7 @@ Ori Shadmon, AnyLog
 Ning Bao, TikTok
 
 Zhou Li, UC Irwin
+
+**Recording and Transcript**
+
+https://zoom.us/rec/share/EVsfx2beLX5XHLCpliUIJI0k_Tx61OF9EcYoRAAoewV-5smrTzEjglVdkCe-dUEy.ec4a1N5qKgyyI01x
