@@ -75,3 +75,16 @@ International numbers: https://zoom.us/u/alwnPIaVT
 **Meeting materials**
 [Privacy-Enhancing Technologies (PET) Initiative (1).pdf](https://github.com/user-attachments/files/20892376/Privacy-Enhancing.Technologies.PET.Initiative.1.pdf)
 
+**Participants**
+
+Anne Wu, Harvard University
+Roman Zhukov, RedHat
+
+
+Mike, CCC
+Stephanie Ramirez, 
+Kim Berry, JP Morgan,
+Kevin Zhao, Linaro
+Mingshen Sun, TikTok
+Ning Bao, TikTok
+Tina Tsou, TikTok
