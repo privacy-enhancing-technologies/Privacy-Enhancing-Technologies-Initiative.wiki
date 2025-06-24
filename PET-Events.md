@@ -44,7 +44,7 @@ Our BoF "Privacy Enhancing Technologies" has been scheduled for [Tuesday June 24
 
 **Remote participation**
 
-The community can self-register as participants for this meeting.
+The community can self-register as remote participants for this meeting.
 https://zoom-lfx.platform.linuxfoundation.org/meeting/96836698279?password=1f621762-5c9e-47fb-9f17-8af757a24a62
 
 **Join via audio**
