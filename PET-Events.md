@@ -78,13 +78,20 @@ International numbers: https://zoom.us/u/alwnPIaVT
 **Participants**
 
 Anne Wu, Harvard University
+
 Roman Zhukov, RedHat
 
 
 Mike, CCC
+
 Stephanie Ramirez, 
+
 Kim Berry, JP Morgan,
+
 Kevin Zhao, Linaro
+
 Mingshen Sun, TikTok
+
 Ning Bao, TikTok
+
 Tina Tsou, TikTok
