@@ -40,4 +40,34 @@ Each of these topics is intended to spark open conversation. They encourage atte
 
 **Scheduled Time and Venue**
 
-Our BoF "Privacy Enhancing Technologies" has been scheduled for [Tuesday June 24 3:05pm - 3:45pm](https://sched.co/264qW) at Table 1. Unconference Sessions will take place in Bluebird Ballroom 2H. As a reminder, sessions will be set up in a round table format to encourage discussion. There will be no AV—only a flip chart will be provided.
+Our BoF "Privacy Enhancing Technologies" has been scheduled for [Tuesday June 24 3:05pm - 3:45pm](https://sched.co/264qW) at Table 1. Unconference Sessions will take place in Bluebird Ballroom 2H. As a reminder, sessions will be set up in a round table format to encourage discussion. 
+
+**Remote participation**
+
+The community can self-register as participants for this meeting.
+https://zoom-lfx.platform.linuxfoundation.org/meeting/96836698279?password=1f621762-5c9e-47fb-9f17-8af757a24a62
+
+**Join via audio**
+
+One tap mobile:
+    
+US (iOS): +12532158782,,96836698279#,,,,*489508# or +13462487799,,96836698279#,,,,*489508#
+    
+US (Android): +12532158782;96836698279#;489508# or 
+    +13462487799;96836698279#;489508#
+    
+Or dial:
+    
+US: +1 253 215 8782 or +1 346 248 7799 or +1 669 900 6833 or +1 301 715 8592
+    
+or +1 312 626 6799 or +1 646 374 8656 or 877 369 0926 (Toll Free) or 855 880 1246 (Toll Free)
+    
+Canada: +1 647 374 4685 or +1 647 558 0588 or +1 778 907 2071 or +1 204 272 7920
+    
+or +1 438 809 7799 or +1 587 328 1099 or 855 703 8985 (Toll Free)
+    
+Meeting ID: 96836698279
+    
+Meeting Passcode: 489508
+    
+International numbers: https://zoom.us/u/alwnPIaVT
