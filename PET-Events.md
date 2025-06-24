@@ -71,3 +71,7 @@ Meeting ID: 96836698279
 Meeting Passcode: 489508
     
 International numbers: https://zoom.us/u/alwnPIaVT
+
+**Meeting materials**
+[Privacy-Enhancing Technologies (PET) Initiative (1).pdf](https://github.com/user-attachments/files/20892376/Privacy-Enhancing.Technologies.PET.Initiative.1.pdf)
+
