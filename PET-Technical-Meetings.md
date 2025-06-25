@@ -1,4 +1,6 @@
-Technical meeting #1
+
+<details>
+<summary>Technical meeting #1</summary>
 
 Next Meeting: Wednesday, June 11th, 10:00 America/Los_Angeles
 
@@ -109,3 +111,4 @@ Dineshwar discussed the need to balance rapid AI development with effective gove
 **Agentic AI Privacy Challenges**:
 
 The meeting focused on privacy and data security challenges in the context of agentic AI, with Dineshwar emphasizing the importance of balancing privacy with development speed. Tina discussed the creation of a problem statement document and shared details about an upcoming Birds of Feather (BoF) session at the Open Source Summit North America in Denver on June 24th. The group also discussed potential remote participation options for those unable to attend in person, and Emanuele inquired about the official announcement of the technical group, which Tina clarified would be made at a later date.
+</details>
