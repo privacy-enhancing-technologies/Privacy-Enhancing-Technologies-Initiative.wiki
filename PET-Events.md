@@ -102,3 +102,65 @@ Tina Tsou, TikTok
 Quentin Hartman, Hartkraft
 
 And more participants we didn't catch the name.
+
+**Meeting Summary**
+
+**Quick Recap**
+The Linux Foundation's Privacy Enhancing Technology (PET) initiative held a roundtable discussion where participants were introduced to the virtual meeting environment and shared updates on their privacy initiatives, including TikTok's efforts in developing and open-sourcing privacy-preserving technologies. The meeting covered technical presentations on various privacy-focused projects, including multi-party computation and differential privacy applications, while addressing concerns about data privacy and regulatory compliance. The session concluded with discussions on GitHub repository access and collaboration processes, emphasizing the importance of community engagement and open-source contributions in advancing privacy technologies.
+
+**Next Steps**
+Tina Tsou to update the GitHub README with links to the technical charter and other important documents. - Done
+Tina Tsou to fix the broken link for subscribing to the mailing list on the GitHub page. - Done
+Tina Tsou to add a link to the wiki from the GitHub README. - Done
+Tina Tsou to invite all attendees to the GitHub repository as contributors. - Done
+Pet Initiative team to create a Slack channel for community engagement.
+Pet Initiative team to prepare for an official announcement of the initiative at the EU Open Source Summit in August.
+Pet Initiative team to reach out to potential partners like Google, Microsoft, or Meta for collaboration on the initiative.
+Pet Initiative team to monitor and compile information on privacy regulations in different countries.
+Pet Initiative team to develop materials for educating policymakers and regulators about privacy-enhancing technologies.
+**Summary**
+**Linux Foundation PET Initiative Roundtable:**
+
+The Linux Foundation's Privacy Enhancing Technology (PET) initiative held a roundtable discussion, with participants including Aidan from Stardos, Mike from Confidential Computing Consortium, Ning Bao from TikTok, and Tina Tsou from TikTok's influence team. The meeting focused on introductions and setting up the virtual meeting environment, with Tina Tsou providing the Zoom meeting details (ID: 963666, passcode: 489508). The session was described as being conversational in nature, with prepared slides available for reference, and was recorded for future reference.
+
+
+
+**LF PET Initiatives:**
+
+Mingshen Sun, Tina Tsou, and Ning Bao presented on LF PET initiatives, highlighting their mission to embed privacy at every layer of technology through open collaboration and the development of privacy-enhancing technologies (PETs) such as multi-party computation and homomorphic encryption. The presentation outlined three main missions: fostering open source collaboration on privacy technologies, promoting privacy-by-design principles, and improving cross-company communication about PET use cases. The initiative, which already has significant industry participation, holds bi-weekly technical meetings on Thursdays at 10 AM California time and encourages community engagement through GitHub and upcoming technical courses.
+
+
+
+**TikTok's Privacy-Preserving Technologies:**
+
+Mingshen discussed TikTok's approach to privacy-preserving technologies (PT), highlighting three key areas: enabling data-driven insights without compromising privacy through secure multi-party computation, homomorphic encryption, and federated learning; embedding strong data protection at every architecture layer using open source implementations to build trust; and community education to lower the barrier to adopting PT technologies. They detailed the Manatee project, a 2-year-old open-source initiative that provides a trusted research platform for sharing TikTok data with researchers, and mentioned that TikTok maintains both internal PT initiatives and contributes to open source projects in this space.
+
+
+
+**Privacy-Focused Ad Measurement Solution:**
+
+Tina presented a technical discussion on a privacy-focused project that combines multi-party computation (MPC) and differential privacy (DP) to address ad measurement while protecting user privacy. The approach, known as DP-PSI (Differentiation Privacy Set Intersection), allows two parties to find common items in their data without revealing individual records, using carefully calibrated noise to ensure accuracy in aggregate data without compromising individual privacy. The project, which began as a solution for TikTok's ad measurement needs, has been open-sourced to invite community collaboration and academic review, with documentation available in the TikTok Privacy Innovation repository.
+
+
+
+**Differential Privacy and Initiative Updates:**
+
+The group discussed concerns about data privacy and attacks on differential privacy techniques, with Tina explaining that while individual data is preserved in differential privacy, they approach the technology from both system design and vulnerability attack perspectives. They clarified that a privacy initiative was launched but not officially announced during the summit due to pending internal approvals, and discussed plans to announce it at the foundation open source summit in August. The team also addressed concerns about the Linux Foundation Initiative's presence on their website and GitHub, with Tina agreeing to add the Linux Foundation logo and link to the technical charter and contribution agreement in the README.
+
+
+
+**Privacy-Go: Trust Through Design:**
+
+Mingshen presented on Privacy-Go, an initiative that enables valuable insights through privacy-preserving analytics without exposing personal data. The project allows responsible data sharing and open collaboration, with the goal of protecting user data privacy while fostering innovation. Ning emphasized the importance of building trust through design and highlighted the LPA initiative as a platform for sharing knowledge and code. The presentation concluded with information on how to get involved in the PET community, including joining GitHub repositories and contributing to open-source projects.
+
+
+
+**Global Data Privacy Collaboration Initiative:**
+
+The group discussed the importance of confidentiality in computing and the need to collaborate with regulators. They agreed to monitor different regulations around the world and work together on technologies that protect privacy and data security. Tina mentioned that they would work with privacy legal colleagues to understand the regulatory landscape in various jurisdictions. The group also discussed the potential benefits of having a diverse group of stakeholders involved in these discussions with regulators.
+
+
+
+**GitHub Access Setup for Team:**
+
+The meeting focused on setting up GitHub access for team members. Tina discussed the process of inviting team members to join the GitHub repository, emphasizing the need for everyone's GitHub ID. They decided to use the traditional method of inviting members by email to ensure accuracy. The team also addressed issues with accessing the wiki and agreed to add a link to the wiki from the GitHub page.
