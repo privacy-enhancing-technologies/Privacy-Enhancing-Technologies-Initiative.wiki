@@ -1,19 +1,3 @@
-
-<details>
-<summary>Technical meeting #1</summary>
-
-Next Meeting: Wednesday, June 11th, 10:00 America/Los_Angeles
-
-Repeats: Every 14 days at 10:00 America/Los_Angeles
-
-Meeting Description:
-Agenda: 
-1. Recap the LF PET Initiative governance documentation, Tina Tsou, 10 mins, https://docs.google.com/document/d/1cfToNLRbOSf3n_tLMuEkCVUqzErYy-FhnROTNkjlDAI/edit?tab=t.0
-2. Problem statement, Mingshen Sun, 20 mins 
-3. Shadow AI, Dineshwar Sahni, Visa, 10 mins
-3. BoF in OSS NA, Tina Tsou, 10 mins, https://github.com/lfpet/pet/wiki/PET-Events
-4. Open discussion, all, 10 mins
-
 Ways to join meeting:
 1. Join from PC, Mac, iPad, or Android
 [Join Meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/97918693361?password=9acc61ee-bf9d-4b89-bc0b-4fbee2c688ee)
@@ -35,6 +19,34 @@ Meeting ID: 97918693361
 Meeting Passcode: 002318
 
 [International numbers](https://zoom.us/u/alwnPIaVT)
+
+<details>
+<summary>Technical meeting #2</summary>
+
+Thursday, June 26, 10:00 America/Los_Angeles
+Meeting Description:
+Agenda: 
+1. Recap the LF PET BoF, Tina Tsou, 10 mins, https://github.com/lfpet/pet/wiki/PET-Events
+2. TSC, all, 20 mins 
+3. Preparation of Problem Statement Document, 10 mins, Neetu Jain, JPMorgan Chase; Marcela Melara, Intel; Tina Tsou, TikTok, Ori Shadmon, AnyLog
+4. Open discussion, all, 10 mins
+</details>
+<details>
+<summary>Technical meeting #1</summary>
+
+Wednesday, June 11th, 10:00 America/Los_Angeles
+
+Repeats: Every 14 days at 10:00 America/Los_Angeles
+
+Meeting Description:
+Agenda: 
+1. Recap the LF PET Initiative governance documentation, Tina Tsou, 10 mins, https://docs.google.com/document/d/1cfToNLRbOSf3n_tLMuEkCVUqzErYy-FhnROTNkjlDAI/edit?tab=t.0
+2. Problem statement, Mingshen Sun, 20 mins 
+3. Shadow AI, Dineshwar Sahni, Visa, 10 mins
+3. BoF in OSS NA, Tina Tsou, 10 mins, https://github.com/lfpet/pet/wiki/PET-Events
+4. Open discussion, all, 10 mins
+
+
 
 **Participants**:
 
