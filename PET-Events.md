@@ -99,4 +99,6 @@ Ning Bao, TikTok
 
 Tina Tsou, TikTok
 
+Quentin Hartman, Hartkraft
+
 And more participants we didn't catch the name.
