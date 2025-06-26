@@ -81,8 +81,11 @@ Anne Wu, Harvard University
 
 Roman Zhukov, RedHat
 
+Marcela Melara, Intel
 
-Mike, CCC
+Mike Bursell, Confidential Computing Consortium
+
+Annie Wu, Harvard University OpenDP
 
 Stephanie Ramirez, 
 
@@ -95,3 +98,5 @@ Mingshen Sun, TikTok
 Ning Bao, TikTok
 
 Tina Tsou, TikTok
+
+And more participants we didn't catch the name.
