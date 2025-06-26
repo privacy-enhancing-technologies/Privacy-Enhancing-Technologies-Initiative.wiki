@@ -29,7 +29,8 @@ Agenda:
 1. Recap the LF PET BoF, Tina Tsou, 10 mins, https://github.com/lfpet/pet/wiki/PET-Events
 2. TSC, all, 20 mins 
 3. Preparation of Problem Statement Document, 10 mins, Neetu Jain, JPMorgan Chase; Marcela Melara, Intel; Tina Tsou, TikTok, Ori Shadmon, AnyLog
-4. Open discussion, all, 10 mins
+4. "I Love PET" community hosted webinar, Frankie Berry, 5 mins
+4. Open discussion, all, 5 mins
 </details>
 <details>
 <summary>Technical meeting #1</summary>
