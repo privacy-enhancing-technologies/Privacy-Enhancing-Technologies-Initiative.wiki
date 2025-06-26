@@ -25,12 +25,21 @@ Meeting Passcode: 002318
 
 Thursday, June 26, 10:00 America/Los_Angeles
 Meeting Description:
-Agenda: 
+****Agenda****: 
 1. Recap the LF PET BoF, Tina Tsou, 10 mins, https://github.com/lfpet/pet/wiki/PET-Events
 2. TSC, all, 20 mins 
 3. Preparation of Problem Statement Document, 10 mins, Neetu Jain, JPMorgan Chase; Marcela Melara, Intel; Tina Tsou, TikTok, Ori Shadmon, AnyLog
 4. "I Love PET" community hosted webinar, Frankie Berry, 5 mins
 4. Open discussion, all, 5 mins
+
+****Participants****
+Neetu Jain, JPMorgan Chase
+Ori Shadmon, AnyLog
+Frankie Berry, Copper Lanterns
+Mingshen Sun, TikTok
+Ning Bao, TikTok
+Tina Tsou, TikTok
+
 </details>
 <details>
 <summary>Technical meeting #1</summary>
