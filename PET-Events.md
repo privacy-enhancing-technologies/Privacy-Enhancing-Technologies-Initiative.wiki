@@ -1,9 +1,8 @@
 # **Upcoming PET Events**
 
 ## **I Love PETs Webinar July 22nd**
+**We are still recruiting speakers for this event!** If you are interested in presenting a 20-minute talk or demo please contact Frankie Berry ([frankie@copperlanterninc.com](mailto:frankie@copperlanterninc.com)) to confirm your participation.
 ![I Love PETs Webinar Card](https://copperlanterninc.com/wp-content/uploads/2025/06/Webinar-Card_PETs_1.png)
-
-**We are still recruiting speakers for this event!** If you are interested in presenting a 20-minute talk please contact Frankie Berry ([frankie@copperlanterninc.com](mailto:frankie@copperlanterninc.com)) to confirm your participation.
 
 ### **Event Details**
 
@@ -11,7 +10,9 @@
 
 **Strategy**: Harness the power of major contributors to drive adoption of PETs. 
 
-**Plan**: Host a half-day "I Love PETs" webinar on July 22, 2025 bringing together key contributors and sponsors to share knowledge about Pets. The event will be hosted by TikTok in support of the PETs initiative. Notable invited speakers include experts from TikTok, Google, Meta, Snapchat, Netflix, ServiceNow, Provably.ai, AnyLog, UC Irvine, UC Riverside, and more.
+**Plan**: Host a half-day "I Love PETs" webinar on July 22, 2025 bringing together key contributors and sponsors to share knowledge about Pets. The event will be hosted by TikTok in support of the PETs initiative. Notable invited speakers include experts from TikTok, Google, Meta, Snapchat, Netflix, ServiceNow, Provably.ai, AnyLog, UC Irvine, UC Riverside, and more. Content and recordings from the event will be hosted on speaker websites, YouTube, and Slideshare as well as promoted on social media.
+
+**Format**: 20-minute talks/demos from 10-12 different speakers. 
 
 
 
