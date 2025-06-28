@@ -3,11 +3,15 @@
 ## **I Love PETs Webinar July 22nd**
 ![I Love PETs Webinar Card](https://copperlanterninc.com/wp-content/uploads/2025/06/Webinar-Card_PETs_1.png)
 
-# ### **Executive Summary**
+**We are still recruiting speakers for this event!** If you are interested in presenting a 20-minute talk please contact Frankie Berry ([frankie@copperlanterninc.com](mailto:frankie@copperlanterninc.com)) to confirm your participation.
+
+### **Event Details**
 
 **Goal**: Activate Linux community support for PEts.
-**Strategy: Harness the power of major contributors to drive adoption of PETs. 
-**Plan: Host a half-day "I Love PETs" webinar on July 22, 2025 bringing together key contributors and sponsors to share knowledge about Pets. The event will be hosted by TikTok in support of the PETs initiative. Notable invited speakers include experts from TikTok, Google, Meta, Snapchat, Netflix, ServiceNow, Provably.ai, AnyLog, UC Irvine, UC Riverside, and more.
+
+**Strategy**: Harness the power of major contributors to drive adoption of PETs. 
+
+**Plan**: Host a half-day "I Love PETs" webinar on July 22, 2025 bringing together key contributors and sponsors to share knowledge about Pets. The event will be hosted by TikTok in support of the PETs initiative. Notable invited speakers include experts from TikTok, Google, Meta, Snapchat, Netflix, ServiceNow, Provably.ai, AnyLog, UC Irvine, UC Riverside, and more.
 
 
 
