@@ -33,12 +33,43 @@ Meeting Description:
 4. Open discussion, all, 5 mins
 
 ****Participants****
+
 Neetu Jain, JPMorgan Chase
 Ori Shadmon, AnyLog
 Frankie Berry, Copper Lanterns
 Mingshen Sun, TikTok
 Ning Bao, TikTok
 Tina Tsou, TikTok
+
+**Meeting Summary**
+
+**Quick Recap**
+The meeting began with agenda setting and technical discussions, including a recap of the FPAD meeting and plans for a community-hosted webinar. The team engaged in discussions about privacy-focused projects and technical presentations, while also addressing GitHub access and contributor identification for the Technical Steering Committee (TSC). The conversation ended with a review of a draft technical problem statement document and discussions about TSC formation, including the need for employer clearance for some participants.
+
+**Next Steps**
+Tina to upload the presentation document to the events section of the wiki.
+Tina to contact potential TSC members individually to gauge their interest and availability for regular participation.
+Tina to create a Google Doc version of the problem statement document for collaborative editing.
+Neetu to seek clearance from employer for TSC participation and update the team.
+Frankie to create a new entry in the Pets event section of the wiki for the community hosted webinar.
+Ori to discuss with his team and confirm who will present on Federated learning at the webinar.
+Neetu to explore potential speakers from the FinOS community for the webinar.
+All team members to consider speaking at the webinar and inform Frankie if interested.
+All team members to subscribe to the mailing list to receive calendar invites for future meetings.
+
+**Summary**
+
+**BoF Recap and Agenda Planning**:
+The meeting began with Tina addressing technical difficulties and introducing the agenda, which included a recap of the FPAD meeting, preparation for the province statement document, and an open discussion. Frankie mentioned the community-hosted webinar idea for July 20th, which Tina added to the agenda. Tina then reviewed the FPAD meeting recap, noting that 14 people attended. The conversation ended with a brief overview of the agenda items and time allocation for each topic.
+
+**Privacy Projects and Community Engagement**:
+The meeting covered a roundtable discussion on privacy-focused projects, including MPC and DP applications, and emphasized the importance of community engagement and open source contribution. Tina updated the GitHub README link and announced plans for an official announcement in Europe in August, while also reaching out to potential partners like Google, Microsoft, and Meta. The team discussed monitoring privacy regulations in different countries and highlighted technical presentations on privacy-preserving technologies and data-driven insights without compromising privacy. The conversation ended with a discussion on GitHub access setup and the need to identify contributors and committers for the Technical Steering Committee (TSC).
+
+**TSC Composition and Engagement Discussion**:
+Tina presented a list of contributors to the project, including several individuals from various organizations who have made technical contributions. Mingshen raised a question about the TSC's involvement and engagement, suggesting that potential members should be contacted to confirm their interest and willingness to participate actively. They agreed to start a thread for the TSC and invite interested contributors to the next meeting to discuss their involvement and draft the TSC composition document for consensus.
+
+**Technical Problem Statement Review Meeting**:
+Tina presented a draft technical problem statement document and outlined its structure, including sections on executive summary, technical challenges, federated learning, MPC, edge data privacy, governance structure, AI development, and cross-cutting concerns. The team agreed to use Google Docs for collaborative editing rather than the wiki. Neetu Jain expressed the need to get employer clearance for open source project participation, which might not be ready by the next meeting, but she will keep the team updated. The group also discussed the formation of the Technical Steering Committee (TSC), with members committing to bi-weekly meetings and a document to be drafted for consensus.
 
 </details>
 <details>
