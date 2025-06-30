@@ -186,3 +186,7 @@ The group discussed the importance of confidentiality in computing and the need 
 **GitHub Access Setup for Team:**
 
 The meeting focused on setting up GitHub access for team members. Tina discussed the process of inviting team members to join the GitHub repository, emphasizing the need for everyone's GitHub ID. They decided to use the traditional method of inviting members by email to ensure accuracy. The team also addressed issues with accessing the wiki and agreed to add a link to the wiki from the GitHub page.
+
+**Recording and transcript**:
+
+https://zoom.us/rec/share/6qlD7txHhFminTPsiihHUP4fZU_5oxa5zzNBLl89Rx7zR_saWOjLB3X26yP9m849.AqLl3KGSueZPkNOH
