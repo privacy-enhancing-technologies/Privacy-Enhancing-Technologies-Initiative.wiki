@@ -24,7 +24,9 @@ Meeting Passcode: 002318
 <summary>Technical meeting #2</summary>
 
 Thursday, June 26, 10:00 America/Los_Angeles
+
 Meeting Description:
+
 ****Agenda****: 
 1. Recap the LF PET BoF, Tina Tsou, 10 mins, https://github.com/lfpet/pet/wiki/PET-Events
 2. TSC, all, 20 mins 
