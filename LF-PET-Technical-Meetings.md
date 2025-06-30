@@ -21,6 +21,19 @@ Meeting Passcode: 002318
 [International numbers](https://zoom.us/u/alwnPIaVT)
 
 <details>
+<summary>Technical meeting #3</summary>
+Thursday, July 10, 10:00 America/Los_Angeles
+
+Meeting Description:
+
+****Agenda****: 
+1. TSC Composition, volunteering from initial committers, all, 10 mins, 
+2. Update of Problem Statement Document, 10 mins, Neetu Jain, JPMorgan Chase; Marcela Melara, Intel; Mingshen Sun, Tina Tsou, TikTok; Ori Shadmon, AnyLog, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Initiative-Documents
+3. "I Love PET" community hosted webinar, Frankie Berry, 5 mins, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Events#i-love-pets-webinar-july-22nd
+4. Open discussion, all, 5 mins
+</details>
+
+<details>
 <summary>Technical meeting #2</summary>
 
 Thursday, June 26, 10:00 America/Los_Angeles
