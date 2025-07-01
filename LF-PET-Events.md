@@ -9,6 +9,8 @@
 
 ### **Event Details**
 
+**Register to attend:** [I ❤️ PETs: Merging AI, Identity & Privacy Through Open Innovation](https://lu.ma/63rusdzw)
+
 **Goal**: Activate Linux community support for PEts.
 
 **Strategy**: Harness the power of major contributors to drive adoption of PETs. 
