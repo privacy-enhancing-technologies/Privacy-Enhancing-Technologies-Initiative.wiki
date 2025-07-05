@@ -1,3 +1,7 @@
+Bi-weekly Technical Meetings
+
+Thursdays, 10:00 America/Los_Angeles
+
 Ways to join meeting:
 1. Join from PC, Mac, iPad, or Android
 [Join Meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/97918693361?password=9acc61ee-bf9d-4b89-bc0b-4fbee2c688ee)
