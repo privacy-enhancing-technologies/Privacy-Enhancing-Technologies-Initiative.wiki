@@ -33,6 +33,7 @@ WeDriveU
 **LF PET Initiative – Supporting Organization Roles**
 
 The LF PET Initiative is an open, community-driven project. Its public documentation does not specify any required membership fees or tiered sponsorship levels. For example, the GitHub wiki simply lists supporting organizations by name (Charles Schwab, CyberArk, Elastic, etc.), with no mention of dues or formal tiers. In practice, companies join by contributing to the project rather than by paying a specified fee.
+
 **Expected Participation**
 
 Supporting organizations are expected to actively engage in the LF PET community. Key expectations include:
@@ -40,12 +41,14 @@ Supporting organizations are expected to actively engage in the LF PET community
 **Attend bi-weekly technical meetings**. The project holds virtual technical meetings every two weeks (Thursdays at 10:00 AM PT). These meetings are open to all (any interested party is welcome), and agendas/minutes are published publicly. Supporting organizations should send engineers or researchers to participate in these forums.
 **Participate in working groups and subprojects**. The initiative encourages formation of special interest groups (e.g. focused on MPC, federated learning, TEEs, etc.). Supporting organizations should contribute technical resources (developers, researchers, test environments) and share real-world PET use cases via these groups and on the mailing list.
 **Engage with the Technical Steering Committee (TSC)**. The LF PET TSC, composed of key project contributors, “sets the overall direction of the project” and oversees technical strategy. While TSC seats are held by individuals (not by organization), major contributors from a supporting company can be added as TSC members by majority vote. In practice this means active organizations help form the TSC and shape decisions.
+
 **Contribution Requirements**
 
 Supporting organizations are expected to contribute to the project under standard Linux Foundation open-source practices:
 **Code and content contributions**. The README invites all kinds of contributions: reporting issues, submitting code (via GitHub pull requests), writing documentation or tutorials, and proposing new features. In particular, organizations are expected to provide development effort (code and tests) and documentation to advance PET tools and frameworks.
 **Contributor agreement & policies**. Any code contribution must be under an Apache‑2.0 license (as used by LF PET) and the contributor must sign the Linux Foundation Contributor License Agreement (CLA). All contributors (including those from supporting companies) must follow the project’s coding/review guidelines and the LF Code of Conduct.
 **Sharing use cases and expertise**. Supporting organizations are encouraged to share real-world PET use cases and domain expertise. The project’s events and discussions often revolve around practical scenarios (e.g. privacy-preserving analytics in finance, healthcare, etc.). By providing use-case examples and best practices, supporting members help steer the project’s priorities.
+
 **Benefits and Privileges**
 
 Organizations that actively support the LF PET Initiative receive visibility and influence within the community:
