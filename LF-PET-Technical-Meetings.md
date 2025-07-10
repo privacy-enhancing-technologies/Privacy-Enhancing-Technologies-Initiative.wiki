@@ -30,6 +30,12 @@ Thursday, July 10, 10:00 America/Los_Angeles
 
 Meeting Description:
 
+Manu Fontaine, CEO, Hushmesh
+Ori Shadmon, AnyLog
+Jenny Lee,
+Zhou Li, UC Irwin
+
+
 ****Agenda****: 
 1. TSC Composition, volunteering from initial committers, all, 10 mins, 
 2. Update of Problem Statement Document, 10 mins, Neetu Jain, JPMorgan Chase; Marcela Melara, Intel; Mingshen Sun, Tina Tsou, TikTok; Ori Shadmon, AnyLog, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Initiative-Documents
