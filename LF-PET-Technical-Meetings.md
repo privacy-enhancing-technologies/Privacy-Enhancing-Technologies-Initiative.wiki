@@ -34,15 +34,15 @@ Manu Fontaine, CEO, Hushmesh
 
 Ori Shadmon, AnyLog
 
-Jenny Lee,
+Jenny Lee, Perforce Delphix
 
 Zhou Li, UC Irwin
 
-Tom Syth, 
+Tom Syth, Perforce Delphix
 
 John Sender, Informatica
 
-Nick Carter,
+Nick Carter, Vonage
 
 Sachin Bhakar, Shell
 
