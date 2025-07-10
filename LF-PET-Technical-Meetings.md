@@ -25,28 +25,10 @@ Meeting Passcode: 002318
 [International numbers](https://zoom.us/u/alwnPIaVT)
 
 <details>
-<summary>Technical meeting #3</summary>
-Thursday, July 10, 10:00 America/Los_Angeles
+<summary>Technical meeting #4</summary>
+Thursday, July 24, 10:00 America/Los_Angeles
 
 Meeting Description:
-
-Manu Fontaine, CEO, Hushmesh
-
-Ori Shadmon, AnyLog
-
-Jenny Lee, Perforce Delphix
-
-Zhou Li, UC Irvine
-
-Tom Syth, Perforce Delphix
-
-John Sender, Informatica
-
-Nick Carter, Vonage
-
-Sachin Bhakar, Shell
-
-Tina Tsou, TikTok
 
 ****Agenda****: 
 1. TSC Composition, volunteering from initial committers, all, 10 mins, 
@@ -60,6 +42,8 @@ Tina Tsou, TikTok
 Thursday, July 10, 10:00 America/Los_Angeles
 
 Meeting Description:
+
+Participants:
 
 Manu Fontaine, CEO, Hushmesh
 
