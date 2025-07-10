@@ -14,8 +14,11 @@ These responsibilities (modeled on standard LF project TSC guidance) ensure that
 The TSC is comprised of the project’s key contributors and committers. As of mid-2025, members include:
 
 Mingshen Sun - TikTok
+
 Tina Tsou - TikTok
+
 Ori Shadmon - AnyLog
+
 Zhou Li - UC Irvine
 
 
