@@ -40,7 +40,7 @@ Zhou Li, UC Irwin
 
 Tom Syth, 
 
-John Sender,
+John Sender, Informatica
 
 Nick Carter,
 
