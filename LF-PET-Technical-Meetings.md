@@ -36,6 +36,37 @@ Ori Shadmon, AnyLog
 
 Jenny Lee, Perforce Delphix
 
+Zhou Li, UC Irvine
+
+Tom Syth, Perforce Delphix
+
+John Sender, Informatica
+
+Nick Carter, Vonage
+
+Sachin Bhakar, Shell
+
+Tina Tsou, TikTok
+
+****Agenda****: 
+1. TSC Composition, volunteering from initial committers, all, 10 mins, 
+2. Update of Problem Statement Document on Edge Data privacy, DP, MPC, 10 mins, Zhou Li, UC Irvine Neetu Jain, JPMorgan Chase; Marcela Melara, Intel; Mingshen Sun, Tina Tsou, TikTok; Ori Shadmon, AnyLog, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Initiative-Documents
+3. "I Love PET" community hosted webinar recap, Frankie Berry, 10 mins, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Events#i-love-pets-webinar-july-22nd
+4. Open discussion, all, 5 mins
+</details>
+
+<details>
+<summary>Technical meeting #3</summary>
+Thursday, July 10, 10:00 America/Los_Angeles
+
+Meeting Description:
+
+Manu Fontaine, CEO, Hushmesh
+
+Ori Shadmon, AnyLog
+
+Jenny Lee, Perforce Delphix
+
 Zhou Li, UC Irwin
 
 Tom Syth, Perforce Delphix
