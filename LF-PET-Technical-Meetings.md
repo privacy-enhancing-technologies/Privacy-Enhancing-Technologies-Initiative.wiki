@@ -31,13 +31,21 @@ Thursday, July 10, 10:00 America/Los_Angeles
 Meeting Description:
 
 Manu Fontaine, CEO, Hushmesh
+
 Ori Shadmon, AnyLog
+
 Jenny Lee,
+
 Zhou Li, UC Irwin
+
 Tom Syth, 
+
 John Sender,
+
 Nick Carter,
+
 Sachin Bhakar, Shell
+
 Tina Tsou, TikTok
 
 ****Agenda****: 
