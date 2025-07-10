@@ -34,7 +34,11 @@ Manu Fontaine, CEO, Hushmesh
 Ori Shadmon, AnyLog
 Jenny Lee,
 Zhou Li, UC Irwin
-
+Tom Syth, 
+John Sender,
+Nick Carter,
+Sachin Bhakar, Shell
+Tina Tsou, TikTok
 
 ****Agenda****: 
 1. TSC Composition, volunteering from initial committers, all, 10 mins, 
