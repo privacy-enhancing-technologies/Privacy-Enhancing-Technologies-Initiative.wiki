@@ -23,7 +23,7 @@ PUMCHEALTH.COM
 
 
 
-<img src="https://brand.uci.edu/master-branding/marks/_img/uci_traditional_yel_blue_bckgrnd.png" height="10%" width="10%" /> 
+<img src="https://brand.uci.edu/master-branding/marks/_img/uci_traditional_yel_blue_bckgrnd.png" height="20%" width="20%" /> 
 
 <img src="https://graduate.ucr.edu/sites/default/files/styles/form_preview/public/ucr-logo.jpg?itok=-5NJFCwD" height="10%" width="10%" /> 
 
