@@ -19,7 +19,7 @@ Provably.ai
 
 PUMCHEALTH.COM
 
-<img src="https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg" height="10%" width="10%" /> 
+<img src="https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg" height="20%" width="20%" /> 
 
 
 
