@@ -14,8 +14,9 @@ FuriosaAI
 GEDEFENSE.COM
 
 Informatica
-<img src="https://memverge.com/wp-content/uploads/MemVerge_white-on-blue_Vertical-scaled.png" height="15%" width="15%" /> 
-<br />
+
+<img src="https://memverge.com/wp-content/uploads/MemVerge_white-on-blue_Vertical-scaled.png" height="12%" width="12%" /> 
+
 
 Provably.ai
 
