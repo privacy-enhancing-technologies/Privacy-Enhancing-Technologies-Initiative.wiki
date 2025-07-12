@@ -14,6 +14,8 @@ FuriosaAI
 GEDEFENSE.COM
 
 Informatica
+<img src="https://memverge.com/wp-content/uploads/MemVerge_white-on-blue_Vertical-scaled.png" height="15%" width="15%" /> 
+<br />
 
 Provably.ai
 
@@ -21,8 +23,6 @@ PUMCHEALTH.COM
 
 <img src="https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg" height="20%" width="20%" /> 
 
-<br />
-<img src="https://memverge.com/wp-content/uploads/MemVerge_white-on-blue_Vertical-scaled.png" height="15%" width="15%" /> 
 <br />
 <img src="https://brand.uci.edu/master-branding/marks/_img/uci_traditional_yel_blue_bckgrnd.png" height="15%" width="15%" /> 
 <br />
