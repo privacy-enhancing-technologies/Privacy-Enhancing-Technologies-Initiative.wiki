@@ -27,6 +27,8 @@ PUMCHEALTH.COM
 
 <img src="https://graduate.ucr.edu/sites/default/files/styles/form_preview/public/ucr-logo.jpg?itok=-5NJFCwD" height="10%" width="10%" /> 
 
+<img src="https://memverge.com/wp-content/uploads/MemVerge_white-on-blue_Vertical-scaled.png" height="10%" width="10%" /> 
+
 University of Delaware
 
 WeDriveU
