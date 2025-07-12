@@ -28,7 +28,7 @@ PUMCHEALTH.COM
 <img src="https://graduate.ucr.edu/sites/default/files/styles/form_preview/public/ucr-logo.jpg?itok=-5NJFCwD" height="10%" width="10%" /> 
 
 <br />
-<img src="https://memverge.com/wp-content/uploads/MemVerge_white-on-blue_Vertical-scaled.png" height="25%" width="25%" /> 
+<img src="https://memverge.com/wp-content/uploads/MemVerge_white-on-blue_Vertical-scaled.png" height="20%" width="20%" /> 
 
 University of Delaware
 
