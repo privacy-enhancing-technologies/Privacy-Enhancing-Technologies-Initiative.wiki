@@ -1,7 +1,6 @@
 # **Upcoming PET Events**
 
 ## **I Love PETs Webinar July 22nd**
-**We are still recruiting speakers for this event!** If you are interested in presenting a 20-minute talk or demo please contact Frankie Berry ([frankie@copperlanterninc.com](mailto:frankie@copperlanterninc.com)) to confirm your participation.
 
 **Register to attend:** [I ❤️ PETs: Merging AI, Identity & Privacy Through Open Innovation](https://lu.ma/63rusdzw)
 
