@@ -4,7 +4,7 @@
 
 **Register to attend:** [I ❤️ PETs: Merging AI, Identity & Privacy Through Open Innovation](https://lu.ma/63rusdzw)
 
-![I Love PETs Webinar Card](https://copperlanterninc.com/wp-content/uploads/2025/06/Webinar-Card_PETs_3.png)
+![I Love PETs Webinar Card](https://copperlanterninc.com/wp-content/uploads/2025/07/PETs-Vertical-Banner-scaled.png)
 
 ### **Event Details**
 
