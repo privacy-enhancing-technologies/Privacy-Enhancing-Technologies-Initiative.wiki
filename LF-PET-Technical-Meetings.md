@@ -31,6 +31,7 @@ Thursday, July 24, 10:00 America/Los_Angeles
 Meeting Description:
 
 ****Agenda****: 
+
 0. Discussion of contribution at NetDPSyn, Prof. Zhou Li, UCI, 10 mins
 1. TSC Composition, volunteering from initial committers, all, 10 mins, 
 2. Update of Problem Statement Document on Edge Data privacy, DP, MPC, 10 mins, Zhou Li, UC Irvine Neetu Jain, JPMorgan Chase; Marcela Melara, Intel; Mingshen Sun, Tina Tsou, TikTok; Ori Shadmon, AnyLog, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Initiative-Documents
