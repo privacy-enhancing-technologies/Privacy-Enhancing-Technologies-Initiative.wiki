@@ -1,4 +1,4 @@
-# **PET Events**
+# **Upcoming Events**
 
 ## **I Love PETs Webinar July 22nd**
 
@@ -21,8 +21,7 @@
 **Format**: 20-minute talks/demos from 10-12 different speakers. 
 
 
-
-
+# **Past Events**
 
 
 ## **Linux Foundation PET Initiative BoF: Purpose and Key Themes**
