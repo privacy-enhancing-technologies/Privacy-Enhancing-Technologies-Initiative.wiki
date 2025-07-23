@@ -9,7 +9,7 @@ Elastic
 
 enclaive GmbH
 
-<img src="https://copperlanterninc.com/wp-content/uploads/2025/07/furiosa-logo.png" height="14%" width="14%" /> 
+<img src="https://copperlanterninc.com/wp-content/uploads/2025/07/furiosa-logo.png" height="15%" width="15%" /> 
 
 GEDEFENSE.COM
 
