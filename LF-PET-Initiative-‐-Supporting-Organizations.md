@@ -15,7 +15,7 @@ GEDEFENSE.COM
 
 Informatica
 
-<img src="https://memverge.com/wp-content/uploads/MemVerge_white-on-blue_Vertical-scaled.png" height="12%" width="12%" /> 
+<img src="https://memverge.com/wp-content/uploads/MemVerge-Logo-03052023.png" height="20%" width="20%" /> 
 
 
 Provably.ai
