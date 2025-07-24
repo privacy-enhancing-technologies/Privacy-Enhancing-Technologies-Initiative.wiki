@@ -48,7 +48,7 @@ Liang Cheng, eBay
 
 Jamilu Abdullahi, Abu Dhabi Commercial Bank
 
-Meeting Description:
+**Meeting Description**:
 
 ****Agenda****: 
 
