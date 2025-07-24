@@ -57,6 +57,82 @@ Meeting Description:
 2. Update of Problem Statement Document on Edge Data privacy, DP, MPC, 10 mins, Zhou Li, UC Irvine Neetu Jain, JPMorgan Chase; Marcela Melara, Intel; Mingshen Sun, Tina Tsou, TikTok; Ori Shadmon, AnyLog, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Initiative-Documents
 3. "I Love PET" community hosted webinar recap, Frankie Berry, 10 mins, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Events#i-love-pets-webinar-july-22nd
 4. Open discussion, all, 5 mins
+
+Quick Recap
+
+The meeting covered research on applying differential privacy to protect network trace data, with Professor Zhou presenting a method for synthesizing tabular data while maintaining privacy and accuracy. The team discussed governance structures and technical challenges related to data privacy, including differential privacy, homomorphic encryption, and federated learning, while exploring potential integration with multiparty computation. The group also addressed open source initiatives, community contributions, and collaboration efforts, particularly focusing on OpenDP as a community-driven project for establishing differential privacy standards.
+
+Next Steps
+
+Zhou to update the meeting agenda page with paper link and Q&A
+
+Tina/Mingshen to draft concrete process for TSC process
+
+Vint to write paragraph describing confidential computing method for multi-party data sharing
+
+Ori to review and potentially reorganize/simplify the problem statement document
+
+James to review and provide input on sectors/verticals for privacy use cases
+
+James to edit OpenDP section of the document
+
+Team to categorize and simplify the core PET domains section in the problem statement document
+
+Team to add more description about homomorphic encryption in the problem statement document
+
+Team to format and make more readable the governance structure section for PET adoption
+
+Team to add reference links for Edge Lake and Edge data privacy
+
+Team to post YouTube recording link of the webinar to the event details page
+
+Team to create Slack channel for the group
+
+Summary
+
+Differential Privacy in Network Traces:
+
+Professor Zhou presented research on applying differential privacy to protect private information in network traces, highlighting the challenges of data sharing in network applications. He explained that while generative adversarial networks were previously used for data synthesis, they could still leak sensitive information. The new approach involves using differential privacy to protect data, which is more efficient and better for privacy protection. Zhou's student at UCI led most of the research work, and the next steps involve contributing the developed code to the LFX repo.
+
+Differentially Private Tabular Data Synthesis:
+
+Zhou presented a method for synthesizing tabular data while ensuring differential privacy by first extracting marginals and then adding noise to the marginal tables. The approach was shown to be effective for network data, achieving accuracy comparable to training on raw data but without privacy concerns. Zhou also highlighted that their method is faster than other approaches like GAN-based methods, which are more suitable for image data.
+
+Data Synthesis Project Update:
+
+Zhou presented updates on a data synthesis project that maintains privacy while preserving temporal patterns, which is currently hosted in a student repository at UCI. He outlined plans to improve the user interface, address bugs, and develop more generic methods for tabular data beyond network traces. Tina confirmed that the project would follow the normal foundation process, with a proposal to be drafted and reviewed by the community in about a week. Vint raised a question about how the noise addition process preserves important data patterns, which Zhou did not fully address.
+
+Differential Privacy and Noise Mechanisms:
+
+Zhou explained the concept of differential privacy, focusing on how noise is added to data to protect user privacy while maintaining utility. He described the balance between privacy and utility through the privacy budget and noise mechanisms, particularly using Laplace noise. James raised questions about the relationship between sampling error and the noise added for privacy, and Zhou explained their approach to optimizing noise for one-way marginals while avoiding issues like the "noisy arrow" problem. They discussed the trade-offs involved in selecting which marginals to include and how to minimize overall bias.
+
+Proposal Process and TSC Involvement:
+
+The team discussed the process for preparing a proposal, including providing project details, clarifying license considerations, and identifying maintainers and contributors. Tina outlined the steps for community review and submission, emphasizing the need for a sponsor from the TSC. The group also addressed TSC composition, with Tina inviting volunteers from initial committers and contributors to join. Mike expressed interest in joining the mailing list to track technical developments.
+
+Edge Data Privacy Challenges Update:
+
+The team discussed updates to the problem statement document on edge data privacy, with contributions from Ori and Professor Lee. They explored various technical challenges, including differential privacy (DP) and federated learning, and discussed the potential integration of MPC (Multiparty Computation) with other privacy techniques. Vint shared Google's approach to MPC using confidential computing, which involves encrypted data and program execution in a secure environment to protect privacy. The team agreed to continue adding visualizations and links to relevant resources to enhance understanding of the challenges.
+
+Privacy Initiative Problem Statement:
+
+The group discussed creating a technical problem statement for a privacy initiative, with Tina explaining it should be accessible to non-engineers while providing detailed technical solutions. James suggested organizing the content into three main privacy areas: data joining, computation, and output release, while Vint offered to write a paragraph describing a specific method for multi-party information sharing. The team agreed to maintain a three-stage approach similar to the IETF process, with Tina and James expressing willingness to contribute to different sections of the document.
+
+Homomorphic Encryption: Challenges and Progress:
+
+The group discussed the state of homomorphic encryption, with Zhou explaining that while multiparty computation (MPC) represents a more efficient subset of fully homomorphic encryption (FHE) suitable for real-world applications, FHE still faces significant computational challenges that may require specialized hardware like ASIC accelerators. Zhou mentioned that projects like Darpa's previous efforts have shown promise in this area, though deploying such solutions at scale remains challenging. Liang joined the meeting after returning from a trip and mentioned having previously shared a pre-recording about synthetic data, though the specific details weren't discussed in this segment.
+
+Differential Privacy and Data Protection:
+
+The team discussed differential privacy and its role in protecting data algorithms rather than personal data, with Liang and Zhou explaining that it prevents inference of individual information through query protection. Vint offered to provide a comparison between homomorphic encryption and differential privacy, which he would forward to Tina. Ori explained edge data privacy concepts, highlighting that data remains private when processed locally at the edge rather than being centralized in the cloud. Mingshen suggested reorganizing the core pet domains section to clearly separate core technologies (like differential privacy and federated learning) from their application challenges in different scenarios.
+
+Governance and Integration Challenges:
+
+The meeting focused on discussing governance structures for pet adoption, data privacy, and integration of air development and regulation. Participants, including Jamilu from Abu Dhabi Commercial Bank, discussed challenges such as scalability, performance, usability, accessibility, and regulatory compliance. The group identified overlapping use cases in smart cities, government cloud, public sector data sharing, and healthcare. Ori volunteered to reorganize and simplify the document, while James agreed to review and discuss sectors and verticals.
+
+OpenDP Community Initiatives Update:
+
+The meeting focused on open source initiatives, community contributions, and collaboration efforts, particularly highlighting OpenDP as a community-driven project aiming to establish standards and practices for differential privacy. Tina discussed the success of a recent webinar that attracted over 50,000 views and mentioned plans for upcoming announcements at the Open Source Summit Europe in Amsterdam, pending support from major tech organizations. Liang inquired about the inclusion of synthetic data within the initiative's scope, expressing interest in anonymization techniques, and Tina confirmed that contributions in this area would be welcome. The group also discussed the process of becoming a supporting organization, which involves a simple email application with no fees, and addressed the need for additional supporting organizations to strengthen the initiative.
 </details>
 
 <details>
