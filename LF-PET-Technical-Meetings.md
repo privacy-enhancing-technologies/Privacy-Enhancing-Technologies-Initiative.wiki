@@ -46,7 +46,7 @@ Tina Tsou, TikTok
 
 Liang Cheng, eBay
 
-Jamilu Abdullahi, 
+Jamilu Abdullahi, Abu Dhabi Commercial Bank
 
 Meeting Description:
 
