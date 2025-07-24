@@ -28,7 +28,7 @@ Meeting Passcode: 002318
 <summary>Technical meeting #4</summary>
 Thursday, July 24, 10:00 America/Los_Angeles
 
-Participants:
+**Participants**:
 
 Vint Cerf, Google
 
@@ -58,11 +58,11 @@ Meeting Description:
 3. "I Love PET" community hosted webinar recap, Frankie Berry, 10 mins, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Events#i-love-pets-webinar-july-22nd
 4. Open discussion, all, 5 mins
 
-Quick Recap
+**Quick Recap**
 
 The meeting covered research on applying differential privacy to protect network trace data, with Professor Zhou presenting a method for synthesizing tabular data while maintaining privacy and accuracy. The team discussed governance structures and technical challenges related to data privacy, including differential privacy, homomorphic encryption, and federated learning, while exploring potential integration with multiparty computation. The group also addressed open source initiatives, community contributions, and collaboration efforts, particularly focusing on OpenDP as a community-driven project for establishing differential privacy standards.
 
-Next Steps
+**Next Steps**
 
 Zhou to update the meeting agenda page with paper link and Q&A
 
@@ -88,7 +88,7 @@ Team to post YouTube recording link of the webinar to the event details page
 
 Team to create Slack channel for the group
 
-Summary
+**Summary**
 
 Differential Privacy in Network Traces:
 
