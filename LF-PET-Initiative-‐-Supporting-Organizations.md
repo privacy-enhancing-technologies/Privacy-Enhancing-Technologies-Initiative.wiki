@@ -25,7 +25,7 @@ PUMCHEALTH.COM
 <img src="https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg" height="20%" width="20%" /> 
 
 <br />
-<img src="https://brand.uci.edu/master-branding/marks/_img/uci_traditional_yel_blue_bckgrnd.png" height="15%" width="15%" /> 
+<img src="https://brand.uci.edu/logos/_img/ucirvine-blue.png" height="15%" width="15%" /> 
 <br />
 
 <img src="https://graduate.ucr.edu/sites/default/files/styles/form_preview/public/ucr-logo.jpg?itok=-5NJFCwD" height="15%" width="15%" /> 
