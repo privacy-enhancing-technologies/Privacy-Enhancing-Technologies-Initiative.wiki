@@ -28,6 +28,22 @@ Meeting Passcode: 002318
 <summary>Technical meeting #4</summary>
 Thursday, July 24, 10:00 America/Los_Angeles
 
+Participants:
+
+Vint Cerf, Google
+
+Zhou Li, UCI
+
+James Honaker, Mozilla / OpenDP
+
+Mike Bursell, CCC
+
+Mingshen Sun, TikTok
+
+Ori Shadmon, AnyLog
+
+Tina Tsou, TikTok
+
 Meeting Description:
 
 ****Agenda****: 
