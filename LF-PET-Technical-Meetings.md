@@ -52,7 +52,7 @@ Jamilu Abdullahi, Abu Dhabi Commercial Bank
 
 ****Agenda****: 
 
-0. Discussion of contribution at NetDPSyn, Prof. Zhou Li, UCI, 10 mins
+0. Discussion of contribution at NetDPSyn, Prof. Zhou Li, UCI, 10 mins [Paper link](https://dl.acm.org/doi/10.1145/3646547.3689011)
 1. TSC Composition, volunteering from initial committers, all, 10 mins, 
 2. Update of Problem Statement Document on Edge Data privacy, DP, MPC, 10 mins, Zhou Li, UC Irvine Neetu Jain, JPMorgan Chase; Marcela Melara, Intel; Mingshen Sun, Tina Tsou, TikTok; Ori Shadmon, AnyLog, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Initiative-Documents
 3. "I Love PET" community hosted webinar recap, Frankie Berry, 10 mins, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Events#i-love-pets-webinar-july-22nd
