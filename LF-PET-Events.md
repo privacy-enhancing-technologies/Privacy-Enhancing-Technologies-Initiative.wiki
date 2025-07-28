@@ -1,4 +1,4 @@
-# **Upcoming Events**
+# **Past Events**
 
 ## **I Love PETs Webinar July 22nd**
 
@@ -19,10 +19,6 @@
 **Plan**: Host a half-day "I Love PETs" webinar on July 22, 2025 bringing together key contributors and sponsors to share knowledge about Pets. The event will be hosted by TikTok in support of the PETs initiative. Notable invited speakers include experts from TikTok, Google, Meta, Snapchat, Netflix, ServiceNow, Provably.ai, AnyLog, UC Irvine, UC Riverside, and more. Content and recordings from the event will be hosted on speaker websites, YouTube, and Slideshare as well as promoted on social media.
 
 **Format**: 20-minute talks/demos from 10-12 different speakers. 
-
-
-# **Past Events**
-
 
 ## **Linux Foundation PET Initiative BoF: Purpose and Key Themes**
 
