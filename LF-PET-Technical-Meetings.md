@@ -25,6 +25,12 @@ Meeting Passcode: 002318
 [International numbers](https://zoom.us/u/alwnPIaVT)
 
 <details>
+<summary>Technical meeting #5</summary>
+Thursday, Aug 7, 10:00 America/Los_Angeles
+
+</details>
+
+<details>
 <summary>Technical meeting #4</summary>
 Thursday, July 24, 10:00 America/Los_Angeles
 
