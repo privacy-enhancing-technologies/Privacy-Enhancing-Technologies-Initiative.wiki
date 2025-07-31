@@ -28,6 +28,17 @@ Meeting Passcode: 002318
 <summary>Technical meeting #5</summary>
 Thursday, Aug 7, 10:00 America/Los_Angeles
 
+0. Synthetic data proposal, Liang Cheng, eBay, 15 mins, https://github.com/SCU-TrustworthyAI/SynEval
+
+1. TSC Call for nomination, all, 5 mins, https://lists.privacyenhancingtech.org/g/technical-discuss/message/5
+
+2. Discussion on Problem Statement Document on Edge Data privacy, DP, MPC, 15 mins, Vint Cerf, Google; Zhou Li, UC Irvine; Neetu Jain, JPMorgan Chase; Marcela Melara, Intel; Mingshen Sun, Tina Tsou, TikTok; Ori Shadmon, AnyLog, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Initiative-Documents
+
+3. "I Love PET" community hosted webinar recap, Frankie Berry, 10 mins, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Events#i-love-pets-webinar-july-22nd
+
+4. Open discussion, all, 5 mins
+
+
 </details>
 
 <details>
