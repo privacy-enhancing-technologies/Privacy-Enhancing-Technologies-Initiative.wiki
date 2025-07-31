@@ -41,3 +41,7 @@ GitHub Wiki: Comprehensive documentation and notes are on the GitHub Wiki (e.g. 
 Linux Foundation Charter: The (draft) Technical Charter and related agreements outline TSC authority and procedures. These documents define project scope, decision processes, and membership rules (to be published on the LF site when finalized). https://docs.google.com/document/d/11fBWEuXaoclo5EtK8_ZWtY9JVB_ISA31v66HEKtyubU/edit?tab=t.0
 
 These channels and documents provide the official framework and communications for the TSC. Together, they let any community member review governance details (via the wiki and charter) and participate (via the mailing list and open meetings) in the LF PET Initiative’s technical leadership process.
+
+**Call for Nomination**
+
+https://lists.privacyenhancingtech.org/g/technical-discuss/message/5
