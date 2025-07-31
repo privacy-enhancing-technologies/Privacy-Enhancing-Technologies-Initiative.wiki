@@ -2,21 +2,19 @@
 
 ## **I Love PETs Webinar July 22nd**
 
-![I Love PETs Webinar Card](https://copperlanterninc.com/wp-content/uploads/2025/07/PETs-Vertical-Poster_6-scaled.png)
+[Watch all presentations on-demand.](https://www.youtube.com/playlist?list=PLn2WABM9L4GfcSOTAY-Zt0-O8NDS7UR9m)
 
-![I Love PETs Agenda](https://copperlanterninc.com/wp-content/uploads/2025/07/Agenda_3.png)
+![I Love PETs Webinar Card](https://copperlanterninc.com/wp-content/uploads/2025/07/PETs_Blog-Image_3.png)
+
+![I Love PETs Webinar Agenda](https://copperlanterninc.com/wp-content/uploads/2025/07/Agenda_3.png)
 
 ### **Event Details**
 
-**Register to attend:** [I ❤️ PETs: Merging AI, Identity & Privacy Through Open Innovation](https://lu.ma/63rusdzw)
+On July 22, the community supporting the Linux Foundation PET initiative hosted this half-day webinar. The event brought together leaders from security, privacy, identity, and AI Innovation to explore how emerging privacy enhancing technologies are reshaping the future of data rights, safety, and trust.
 
-**Goal**: Activate Linux community support for PEts.
+Over a hundred developer, security professionals, privacy experts, and product leaders joined to learn, share, and discuss. Now, all those insights are available on-demand. 
 
-**Strategy**: Harness the power of major contributors to drive adoption of PETs. 
-
-**Plan**: Host a half-day "I Love PETs" webinar on July 22, 2025 bringing together key contributors and sponsors to share knowledge about Pets. The event will be hosted by TikTok in support of the PETs initiative. Notable invited speakers include experts from TikTok, Google, Meta, Snapchat, Netflix, ServiceNow, Provably.ai, AnyLog, UC Irvine, UC Riverside, and more. Content and recordings from the event will be hosted on speaker websites, YouTube, and Slideshare as well as promoted on social media.
-
-**Format**: 20-minute talks/demos from 10-12 different speakers. 
+[Watch all presentations on-demand.](https://www.youtube.com/playlist?list=PLn2WABM9L4GfcSOTAY-Zt0-O8NDS7UR9m)
 
 ## **Linux Foundation PET Initiative BoF: Purpose and Key Themes**
 
