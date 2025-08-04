@@ -28,7 +28,7 @@ Meeting Passcode: 002318
 <summary>Technical meeting #5</summary>
 Thursday, Aug 7, 10:00 America/Los_Angeles
 
-0. Synthetic data proposal, Liang Cheng, eBay, 15 mins, https://github.com/SCU-TrustworthyAI/SynEval
+0. Synthetic data proposal, Liang Cheng, eBay, 20 mins, https://github.com/SCU-TrustworthyAI/SynEval
 
 1. TSC Call for nomination, all, 5 mins, https://lists.privacyenhancingtech.org/g/technical-discuss/message/5
 
