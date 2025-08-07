@@ -60,6 +60,54 @@ Ori Shadmon, AnyLog
 
 Tina Tsou, TikTok
 
+**Quick Recap**
+
+Liang from eBay presented on synthetic data generation for protecting customer information while enabling data mining, introducing SynthEval, an open-source framework that evaluates synthetic data quality across fidelity, diversity, and privacy dimensions. The group discussed technical aspects including entropy measures, federated learning approaches, and the potential integration with Edge Lake for distributed data processing, while also addressing questions about seed data quality and the closed-loop evaluation system. Administrative matters were covered including TSC nominations, document revisions regarding data protection and confidential computing, project renaming requirements, and the setup of a Slack channel for team communication.
+
+**Next Steps**
+
+Liang to send an email to the mailing list about the synthetic data evaluation framework project, including IP considerations and licensing details for potential hosting under the PET initiative.
+Mike to find and share the CCC project submission process with Tina as a reference for the PET initiative.
+Mike to review and make changes to the confidential computing section in the problem statement document.
+Tina to update the meeting invitation to include the agenda link.
+Ori to work with Mingshen to simplify the problem statement document from a structural level.
+Mike to ask his governing board about potentially joining the TSC and send an email about it.
+Emanuele to set up a Slack channel for the PET initiative and ask Tina for the list of people to invite.
+TSC nominees to submit their nominations by the deadline .
+All members to help connect with tech giants like Google, Meta, Microsoft for supporting the PET initiative.
+Moshe to follow up with Liang offline about Edge Lake and distributed data processing.
+
+**Summary**
+
+**eBay's AI Security Data Strategy:**
+
+Liang from eBay introduces himself as working in global INFOSEC and security, focusing on protecting eBay from data breaches, especially in AI. He discusses the importance of synthetic data, explaining his interest in generating scalable, high-quality data with privacy preservation for both structural and unstructured data. Liang mentions that eBay has accumulated 30 years of transaction and bidding history data, representing valuable assets that can be mined.
+
+**Synthetic Data Generation at eBay:**
+
+Liang explains that synthetic data can address two key challenges: data scarcity despite increasing computing resources, and regulatory pressures around customer data protection. He describes how synthetic data generation at eBay involves using GAN models for structured data and large language models for unstructured content, with the generated data serving various downstream applications. Liang also introduces SynthEval, an open-source evaluation framework jointly developed by eBay and Santa Clara University that measures synthetic data quality across three dimensions: fidelity, diversity, and privacy protection.
+
+**Amazon Synthetic Data Evaluation Demo:**
+
+Liang presents a demo using Amazon product review data to showcase how their tools can refill missing data and evaluate synthetic data quality. The evaluation metrics include fidelity (how well synthetic data captures original data statistics), utility (whether downstream applications can use the data effectively), diversity (ensuring varied review content), and privacy preservation (measuring if synthetic data reveals information about real data). Liang concludes by mentioning that code is available and opens the floor for questions.
+
+**Data Privacy and Entropy Metrics:**
+
+Mike asks about established measures of entropy in the field, specifically regarding privacy metrics. Liang explains that entropy is one important indicator for data anonymization, with higher entropy values suggesting better anonymization, which regulators appreciate. When Moshe inquires about distributing processing closer to end users rather than centralizing data, Liang clarifies that eBay currently holds customer data in private on-premises data centers but is interested in federated learning approaches that would allow pre-processing on local devices before sending non-confidential information to centralized servers.
+
+**Edge Lake and Synthetic Data Discussion:**
+
+Moshe from anylog discusses Edge Lake, a project under LF that allows data to remain in place while creating a virtual layer for data logic, which could be relevant for Agentic AI and federated learning. Liang explains that eBay's synthetic data generation framework is still developing but is being used in limited scenarios like generating product reviews, with a closed-loop system that uses evaluation metrics to improve the prompting process. Jamilu asks about the importance of seed data quality for evaluations, and Liang encourages community contributions to the open-source framework. The group discusses the TSC nomination process with a deadline of 4 PM California time, and Mike offers to share CCC's established process for project submissions.
+
+**Confidential Computing Document Review Meeting:**
+
+Tina reviews changes to a document, discussing data protection, privacy, and confidential computing. Mike points out that MPC is not a subset of homomorphic encryption, and offers to make edits to the confidential computing section. Tina mentions they're waiting for major companies to join as supporting organizations before announcing at an event in late August or September. Ori agrees to work with Mingshen to simplify the document's structure. The group also discusses a community webinar with 16 speakers whose presentations are now available on demand.
+
+**Project Renaming and Governance Discussion:**
+
+Tina announces that Scott has advised renaming the project by removing "Links Foundation" as it's reserved for founding umbrella projects, while keeping it as a Links Foundation project. She reminds everyone about the TSC nomination deadline and clarifies to Mike that TSC membership is individual-based, not company-based. Emanuele offers to set up a free Slack channel for the group, noting that messages will delete after 90 days. Liang and Tina discuss licensing for project submissions, with Mike confirming that MIT licenses are acceptable to the Linux Foundation as long as they're OSI-approved.
+
+
 
 </details>
 
