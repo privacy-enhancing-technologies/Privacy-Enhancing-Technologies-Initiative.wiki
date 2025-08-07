@@ -36,7 +36,10 @@ Thursday, Aug 7, 10:00 America/Los_Angeles
 
 3. "I Love PET" community hosted webinar recap, Frankie Berry, 10 mins, https://github.com/lfpet/Linux-Foundation-Privacy-Enhancing-Technologies-Initiative/wiki/LF-PET-Events#i-love-pets-webinar-july-22nd
 
-4. Open discussion, all, 5 mins
+4. Rename the repo to "[Privacy-Enhancing-Technologies-Initiative](https://github.com/lfpet/Privacy-Enhancing-Technologies-Initiative)"? because LF and Linux Foundation is reserved for funded umbrella projects, and PET Initiative is a technical project, not funded umbrella project.
+
+5. Open discussion, all, 5 mins
+
 
 
 </details>
