@@ -40,6 +40,25 @@ Thursday, Aug 7, 10:00 America/Los_Angeles
 
 5. Open discussion, all, 5 mins
 
+**Participants**:
+
+Liang Cheng, eBay
+
+Moshe Shadmon, AnyLog
+
+Emanuele Ragnoli, Provably
+
+Heng Yin, UC Riverside
+
+Jamilu Abdullahi, Abu Dhabi Commercial Bank
+
+Mike Bursell, CCC
+
+Mingshen Sun, TikTok
+
+Ori Shadmon, AnyLog
+
+Tina Tsou, TikTok
 
 
 </details>
