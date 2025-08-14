@@ -12,6 +12,8 @@ enclaive GmbH
 
 GEDEFENSE.COM
 
+Google
+
 Informatica
 
 <img src="https://memverge.com/wp-content/uploads/MemVerge-Logo-03052023.png" height="20%" width="20%" /> 
