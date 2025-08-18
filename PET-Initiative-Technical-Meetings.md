@@ -30,7 +30,7 @@ Thursday, Aug 21, 10:00 America/Los_Angeles
 
 **Agenda**
 
-1. Identity and provenance in PETs, Google, 10 mins
+1. Identity and provenance in PETs, Vint Cerf, Google, 10 mins
 
 2. Additional TSC members election status update, voting needed, 5 mins
 
