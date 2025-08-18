@@ -28,11 +28,23 @@ Meeting Passcode: 002318
 <summary>Technical meeting #6</summary>
 Thursday, Aug 21, 10:00 America/Los_Angeles
 
+**Agenda**
+
+1. Identity and provenance in PETs, Google, 10 mins
+
+2. Additional TSC members election status update, voting needed, 5 mins
+
+3. Problem Statement comments resolving, 10 mins
+
+4. Code contribution, 10 mins
+
 </details>
 
 <details>
 <summary>Technical meeting #5</summary>
 Thursday, Aug 7, 10:00 America/Los_Angeles
+
+**Agenda**
 
 0. Synthetic data proposal, Liang Cheng, eBay, 20 mins, https://github.com/SCU-TrustworthyAI/SynEval
 
