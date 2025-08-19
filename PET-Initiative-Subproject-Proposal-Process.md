@@ -22,4 +22,10 @@ Following these steps ensures transparency and gives the community an opportunit
 When submitting a subproject proposal to the mailing list, please structure your email using the following template.  Comprehensive information helps the TSC evaluate the project and accelerates the review process.
 
 **## General Information**
+| Field                        | Description                                                                                                                                       |
+|------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| Name of Project              | Provide the project’s name (and any abbreviations).                                                                                               |
+| Project Description          | Summarise what the project does, its origin and history, and why it is valuable to the PET ecosystem.                                             |
+| Alignment with PET Initiative | Explain how the project advances the PET Initiative’s mission and goals, such as enabling open collaboration, advancing practical PET solutions or fostering privacy and trust. |
+| Project Website URL          | Link to the project’s website or primary documentation.                                                                                           |
 
