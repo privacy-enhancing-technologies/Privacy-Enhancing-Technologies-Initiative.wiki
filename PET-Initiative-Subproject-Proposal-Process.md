@@ -29,3 +29,28 @@ When submitting a subproject proposal to the mailing list, please structure your
 | Alignment with PET Initiative | Explain how the project advances the PET Initiative’s mission and goals, such as enabling open collaboration, advancing practical PET solutions or fostering privacy and trust. |
 | Project Website URL          | Link to the project’s website or primary documentation.                                                                                           |
 
+**## Legal Information**
+| Field                         | Description                                                                                                        |
+|-------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| Project Logo URL or attachment | Provide a link to an official logo or attach an image.                                                            |
+| Project licence               | Specify the software licence under which the project is released (e.g., Apache 2.0).                              |
+| Existing financial sponsorship | List any existing financial support or sponsorship agreements.                                                     |
+| Trademark status              | Indicate whether the project name or logo is trademarked and by whom.                                             |
+
+**## Technical Information**
+
+| Field                            | Description                                                                                                                                                            |
+|----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Source control URL               | Link to the project’s source‑code repository (e.g., GitHub).                                                                                                          |
+| Issue tracker URL                | Provide the URL to your issue tracker (GitHub issues, JIRA, etc.).                                                                                                    |
+| External dependencies and licences | List any third‑party libraries or systems your project depends on and their licences.                                                                                |
+| Names of initial committers      | Identify the individuals who will serve as initial maintainers or committers, especially if they differ from the proposal submitters.                                |
+| Additional considerations         | Include any other information the TSC should consider, such as security posture, community governance or planned roadmap.                                            |
+
+**# Additional Guidance and Resources**
+
+- Community collaboration.  The PET Initiative thrives on open collaboration.  New contributors are encouraged to introduce themselves on the mailing list, discuss design ideas and participate in working groups.  You can also engage via GitHub by opening issues or submitting pull requests.
+- Meetings.  The initiative holds bi‑weekly technical meetings (every other Thursday at 10:00 AM Pacific Time).  Meetings are open to all and meeting agendas, slides and notes are published on the project wiki.  Proposals may be discussed during these meetings.
+- Governance documents.  The draft Technical Charter, Contribution Agreement and Series Agreement outline the project’s scope, governance structure and contributor licence terms.  Review these documents (available via links in the project’s README) to understand contributor obligations.
+- Mission alignment.  To be accepted as a subproject, proposals should align with the PET Initiative’s mission and goals.  Highlight how your project contributes to open collaboration, advances practical PET solutions or promotes privacy and trust.
+By following this process and providing the requested information, you help ensure that the PET Initiative can fairly evaluate new ideas and integrate promising technologies into its growing ecosystem. As the community evolves, the TSC may refine these guidelines; consult the mailing list and wiki for updates.
