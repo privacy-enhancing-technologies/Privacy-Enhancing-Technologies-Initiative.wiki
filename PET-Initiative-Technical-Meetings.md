@@ -40,7 +40,7 @@ Thursday, Aug 21, 11:00 America/Los_Angeles
 4.1 DP: https://lists.privacyenhancingtech.org/g/technical-discuss/message/2, Zhou Li, UCI
 4.2 Synthetic Data: Technical meeting #5, https://github.com/privacy-enhancing-technologies/Privacy-Enhancing-Technologies-Initiative/wiki/PET-Initiative-Technical-Meetings, Liang Cheng, eBay
 
-5. Lightweight process, https://github.com/privacy-enhancing-technologies/Privacy-Enhancing-Technologies-Initiative/wiki/PET-Initiative-Subproject-Proposal-Process, 10 mins
+5. Lightweight process, https://github.com/privacy-enhancing-technologies/Privacy-Enhancing-Technologies-Initiative/wiki/PET-Initiative-Subproject-Proposal-Process, Mingshen Sun, TikTok, 10 mins
 
 6. AoB, 15 mins
 
