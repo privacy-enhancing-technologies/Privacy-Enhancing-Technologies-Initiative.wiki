@@ -1,6 +1,6 @@
 Bi-weekly Technical Meetings
 
-Thursdays, 10:00 America/Los_Angeles
+Thursdays, 10:00 America/Los_Angeles (Sometimes different time if presenter has time conflict, check for each meeting)
 
 Ways to join meeting:
 1. Join from PC, Mac, iPad, or Android
@@ -26,7 +26,7 @@ Meeting Passcode: 002318
 
 <details>
 <summary>Technical meeting #6</summary>
-Thursday, Aug 21, 10:00 America/Los_Angeles
+Thursday, Aug 21, 11:00 America/Los_Angeles
 
 **Agenda**
 
