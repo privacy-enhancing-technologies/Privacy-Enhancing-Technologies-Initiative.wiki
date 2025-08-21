@@ -26,7 +26,7 @@ Meeting Passcode: 002318
 
 <details>
 <summary>Technical meeting #6</summary>
-Thursday, Aug 21, 11:00 America/Los_Angeles
+Thursday, Aug 21, 12:00 America/Los_Angeles
 
 **Agenda**
 
@@ -37,7 +37,9 @@ Thursday, Aug 21, 11:00 America/Los_Angeles
 3. Problem Statement comments resolving, https://github.com/privacy-enhancing-technologies/Privacy-Enhancing-Technologies-Initiative/wiki/PET-Initiative-Documents, 10 mins, 
 
 4. Code contribution, 10 mins
-4.1 DP: https://lists.privacyenhancingtech.org/g/technical-discuss/message/2, Zhou Li, UCI
+
+4.1 DP: https://github.com/privacy-enhancing-technologies/NetDPSyn, Zhou Li, UCI
+
 4.2 Synthetic Data: Technical meeting #5, https://github.com/privacy-enhancing-technologies/Privacy-Enhancing-Technologies-Initiative/wiki/PET-Initiative-Technical-Meetings, Liang Cheng, eBay
 
 5. Lightweight process, https://github.com/privacy-enhancing-technologies/Privacy-Enhancing-Technologies-Initiative/wiki/PET-Initiative-Subproject-Proposal-Process, Mingshen Sun, TikTok, 10 mins
