@@ -35,7 +35,7 @@ When submitting a subproject proposal to the mailing list, please structure your
 | Project Logo URL or attachment | Provide a link to an official logo or attach an image.                                                            |
 | Project licence               | Specify the software licence under which the project is released (e.g., Apache 2.0).                              |
 | Existing financial sponsorship | List any existing financial support or sponsorship agreements.                                                     |
-| Trademark status              | Indicate whether the project name or logo is trademarked and by whom.                                             |
+| Trademark status              | Indicate whether the project name or logo is trademarked and by whom. Check with LF staff whether the trademark needs to be transferred.                                             |
 
 **## Technical Information**
 
