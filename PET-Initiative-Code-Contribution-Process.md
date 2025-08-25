@@ -25,7 +25,7 @@ When submitting a subproject proposal to the mailing list, please structure your
 | Field                        | Description                                                                                                                                       |
 |------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
 | Name of Code contribution             | Provide the code's name (and any abbreviations).                                                                                               |
-| Project Description          | Summarise what the project does, its origin and history, and why it is valuable to the PET ecosystem.                                             |
+| Code Description          | Summarize what the code does, its origin and history, and why it is valuable to the PET ecosystem.                                             |
 | Alignment with PET Initiative | Explain how the project advances the PET Initiative’s mission and goals, such as enabling open collaboration, advancing practical PET solutions or fostering privacy and trust. |
 | Project Website URL          | Link to the project’s website or primary documentation.                                                                                           |
 
