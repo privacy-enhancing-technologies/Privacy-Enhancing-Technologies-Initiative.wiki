@@ -46,6 +46,84 @@ Thursday, Aug 21, 12:00 America/Los_Angeles
 
 6. AoB, 15 mins
 
+**Participants**
+
+Emanuele Ragnoli, Provably
+
+James Honaker, OpenDP, Mozilla
+
+Kirubhakaran Vyravan, Sunoco
+
+Liang Cheng, eBay
+
+Marcela Melara, Intel
+
+Mingshen Sun, TikTok
+
+Nancy Lee, SuperMicro
+
+Ning Bao, TikTok
+
+Ori Shadmon, AnyLog
+
+Sanjay Jain, Stealth Mode
+
+Tina Tsou, TikTok
+
+Vinton Cerft, Google
+
+**Meeting Summary**
+
+**Quick Recap**
+
+The meeting focused on enhancing online trust through identity verification and provenance management, with discussions on technical approaches like digital signatures rather than blockchain for establishing validity and the importance of strong authentication for privacy protection. Members reviewed updates to their problem statement document, discussed code contributions including Net DPC (a system for synthesizing network traces with differential privacy), and established a lightweight process for proposing new sub-projects to the PET initiative. The group also addressed licensing concerns for contributed code, scheduled future presentations on software supply chain information and confidential computing, and confirmed their next meeting for September 4th despite the Labor Day holiday.
+
+**Next Steps**
+
+Vint to add identity and provenance impacts into the technical problem statement document.
+Ori and James to work on simplifying the technical problem statement document from structure level.
+Ori to work with Mingshen to simplify the technical problem statement document.
+Liang to determine the appropriate license for the C-Eval project by evaluating dependency libraries' licenses.
+Tina to invite Liang to the meeting with Scott from LF on Monday to discuss licensing questions.
+Tina to update the contribution process document to clarify that trademark transfer is not required.
+Marcela to check with colleagues about presenting work on software supply chain information or confidential computing at the September 4th meeting.
+Emanuele to inform the group if he can present something in September after returning from vacation.
+
+**Summary**
+
+**Identity and Provenance Online:**
+
+Vint discusses the importance of identity and provenance in the online world, highlighting how distinguishing between humans and AI agents is becoming increasingly difficult yet socially important. He suggests that establishing social norms around identity disclosure could improve trust online, similar to how social engineering changed norms around smoking and seatbelt use. Tina asks if these provenance concerns should be included in their technical problem statement document, and Vint agrees, mentioning the C2PA effort that specifically addresses establishing provenance.
+
+**Digital Security Beyond Blockchain:**
+
+Vinton discusses online safety components including strong authentication methods to prevent impersonation. When asked about blockchain use for prominence management, Vinton expresses skepticism due to concerns about transaction rate scalability and the growing cost of storing information long-term, noting that Google uses blockchains only for specific applications like certificate tracking. He suggests digital signatures as a more reliable alternative to blockchains for establishing validity, and mentions the need to shift to post-quantum cryptography to preserve integrity for extended periods.
+
+**Privacy Paradox and Authentication Challenges:**
+
+James points out a paradox in privacy where knowing the source of information (provenance) is actually essential for ensuring privacy, as formal methods like differential privacy require attributing signals to individuals to prevent information leakage. Vinton agrees and adds that strong authentication is also important for access control, helping prevent impersonation and unauthorized information access. When Tina asks about existing identity management systems, Vinton explains that certificate authorities exist but are imperfect solutions due to technical vulnerabilities and corruption, citing a recent European debate where browser makers successfully argued to maintain their authority to evaluate and reject untrustworthy certificate authorities.
+
+**TSC Election and Document Updates:**
+
+Tina updates the group on the TSC member election status, noting that voting ends on August 23rd. The group discusses changes to the problem statement document, agreeing to include cloud computing for data privacy as Mike suggested. Several members mention their vacation schedules affecting their ability to contribute, with James returning from the mountains and Emanuele leaving for a hiking trip. Ori will work with Mingshen to simplify the document structure, and Tina adjusts editing permissions to allow Ori to make changes.
+
+**Net DPC Code Contribution Update:**
+
+Tina Tsou discusses the code contribution for Net DPC, a system that synthesizes high-fidelity network traces under differential privacy guarantees, which is now live in the organization's repository. Liang explains that they chose to develop C-Eval because no existing framework comprehensively evaluates synthetic data across multiple aspects including fidelity, diversity, and privacy. The team is currently working on finalizing the licensing for the project before sending an email to the Mini list. Tina then presents the lightweight process for proposing new sub-projects to the PET initiative, which includes verifying contributions via email to maintainers and TSC review, designed to address IP concerns from member companies.
+
+**Document Signing and Licensing Discussion:**
+
+Tina and Liang discuss document signing requirements for a project, deciding to clarify that certain documents don't need signatures by adding a note or removing them from the README to avoid confusion. They agree that companies can keep their trademarks when contributing to the technical project without transferring them to the Linux Foundation. Liang raises a question about determining the appropriate license for their project, noting they need to consider the licenses of 10-20 dependency libraries before finalizing their choice.
+
+**Licensing and Contribution Discussion:**
+
+Tina informs Liang about a meeting with Scott from LF next Monday to discuss licensing concerns, and she will resend the invitation to his eBay email. Liang explains they are worried about using libraries contributed by other organizations with more relaxed licenses. Tina mentions looking forward to the contribution about "single" that will work well with the DP part. The group confirms the next meeting will be on September 4th at 10 AM PT (1 PM ET) despite it being the week of Labor Day, and they will review action items including Wing adding identity and provenance impacts to the technical problem statement, completing the team member election, and addressing Liang's questions about contributed code for synthesis data.
+
+**Software Supply Chain Security Presentation:**
+
+Marcela offers to present her work on software supply chain information reduction related to software bill of materials or her work on confidential computing as an integrity mechanism for software and machine learning models. Tina tentatively schedules Marcela for September 4th, giving her two weeks to prepare, and mentions that the document they're working on is a living document that can incorporate existing work. Kirubhakaran introduces himself as an enrollment manager working in economic regulatory compliance who serves as an intermediary between entities and regulators, expressing interest in learning about technology initiatives that support better community outcomes.
+
+
 </details>
 
 <details>
