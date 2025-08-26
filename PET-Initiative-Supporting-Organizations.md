@@ -3,8 +3,8 @@
 Charles Schwab
 <br />
 <img src="https://copperlanterninc.com/wp-content/uploads/2025/07/cyberark-copy.png" height="15%" width="15%" /> 
-
-eBay
+<br />
+<img src="https://copperlanterninc.com/wp-content/uploads/2025/08/ebay.png" height="15%" width="15%" /> 
 
 Elastic
 
