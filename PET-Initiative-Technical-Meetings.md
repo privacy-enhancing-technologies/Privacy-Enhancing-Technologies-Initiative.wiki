@@ -26,6 +26,11 @@ Meeting Passcode: 002318
 
 <details>
 <summary>Technical meeting #6</summary>
+Thursday, Sep 4, 12:00 America/Los_Angeles
+</detail>
+
+<details>
+<summary>Technical meeting #6</summary>
 Thursday, Aug 21, 12:00 America/Los_Angeles
 
 **Agenda**
