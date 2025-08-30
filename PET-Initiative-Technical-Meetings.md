@@ -38,7 +38,6 @@ Thursday, Sep 18, 10:00 America/Los_Angeles
 <details>
 <summary>Technical meeting #7</summary>
 Thursday, Sep 4, 10:00 America/Los_Angeles
-</details>
 
 **Agenda**
 
@@ -50,7 +49,7 @@ Thursday, Sep 4, 10:00 America/Los_Angeles
 Identity and provenance in PETs, Vint Cerf, Google, 10 mins
 
 4. AoB, 30 mins
-
+</details>
 
 <details>
 <summary>Technical meeting #6</summary>
