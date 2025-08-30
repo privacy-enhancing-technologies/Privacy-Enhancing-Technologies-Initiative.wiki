@@ -25,9 +25,32 @@ Meeting Passcode: 002318
 [International numbers](https://zoom.us/u/alwnPIaVT)
 
 <details>
-<summary>Technical meeting #7</summary>
-Thursday, Sep 4, 12:00 America/Los_Angeles
+<summary>Technical meeting #8</summary>
+Thursday, Sep 18, 10:00 America/Los_Angeles
+
+
+**Agenda**
+
+1. Presentation about AI supply chain provenance, Marcela Melara, Marcin Spoczynski, Intel, 30 mins
+
 </details>
+
+<details>
+<summary>Technical meeting #7</summary>
+Thursday, Sep 4, 10:00 America/Los_Angeles
+</details>
+
+**Agenda**
+
+1. Problem statement from Compliance, Kirubhakaran Vyravan, Sunoco, 10 mins
+
+2. Additional TSC members election result, https://lists.privacyenhancingtech.org/g/technical-discuss/message/26, 10 mins
+
+3. Problem Statement update, https://github.com/privacy-enhancing-technologies/Privacy-Enhancing-Technologies-Initiative/wiki/PET-Initiative-Documents,
+Identity and provenance in PETs, Vint Cerf, Google, 10 mins
+
+4. AoB, 30 mins
+
 
 <details>
 <summary>Technical meeting #6</summary>
