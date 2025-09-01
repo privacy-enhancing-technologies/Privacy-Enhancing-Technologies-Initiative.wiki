@@ -48,7 +48,10 @@ Thursday, Sep 4, 10:00 America/Los_Angeles
 3. Problem Statement update, https://github.com/privacy-enhancing-technologies/Privacy-Enhancing-Technologies-Initiative/wiki/PET-Initiative-Documents,
 Identity and provenance in PETs, Vint Cerf, Google, 10 mins
 
-4. AoB, 30 mins
+4. Draft community health documents for review, Tina Tsou, PET Initiative TSC member, 15 mins
+
+5. AoB, all, 15 mins
+
 </details>
 
 <details>
