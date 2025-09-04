@@ -73,6 +73,8 @@ Ning Bao, TikTok
 
 Zhou Li, UCI
 
+Jamilu Abdullahi, Abu Dhabi Commercial Bank
+
 </details>
 
 <details>
