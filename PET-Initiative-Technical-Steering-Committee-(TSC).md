@@ -21,6 +21,12 @@ Ori Shadmon - AnyLog
 
 Zhou Li - UC Irvine
 
+Jamilu Abdullahi - Self
+ 
+Emanuele Ragnoli - Provably
+ 
+Liang Cheng - eBay
+
 
 (Note: Titles above reflect current affiliations; all members serve in their individual capacity on the TSC.) These members generally act as project committers or maintainers and share responsibility for technical decisions. In typical governance practice, the TSC may elect officers (for example a Chair to lead meetings and a Secretary to record notes) to organize its work, though specific role assignments are defined by the charter. Importantly, membership is tied to the individual, not their employer: changing jobs does not by itself remove a person from the TSC.
 
