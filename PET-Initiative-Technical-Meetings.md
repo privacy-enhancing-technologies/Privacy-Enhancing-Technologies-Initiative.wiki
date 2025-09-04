@@ -41,18 +41,37 @@ Thursday, Sep 4, 10:00 America/Los_Angeles
 
 **Agenda**
 
-1. Problem statement from Compliance, Kirubhakaran Vyravan, Sunoco, 10 mins
+1. Additional TSC members election result, https://lists.privacyenhancingtech.org/g/technical-discuss/message/26, 10 mins
 
-2. Additional TSC members election result, https://lists.privacyenhancingtech.org/g/technical-discuss/message/26, 10 mins
+2. Problem Statement update, https://github.com/privacy-enhancing-technologies/Privacy-Enhancing-Technologies-Initiative/wiki/PET-Initiative-Documents,all, 20 mins
 
-3. Problem Statement update, https://github.com/privacy-enhancing-technologies/Privacy-Enhancing-Technologies-Initiative/wiki/PET-Initiative-Documents,
-Identity and provenance in PETs, Vint Cerf, Google, 10 mins
-
-4. Review paperwork of SynEval, Liang Cheng, eBay, Yuhong Liu, Yefeng Yuan, SCU, 15 mins
+3. Review paperwork of SynEval, Liang Cheng, eBay, Yuhong Liu, Yefeng Yuan, SCU, 15 mins
 
 4. Draft community health documents for review, Tina Tsou, PET Initiative TSC member, 15 mins
 
 5. AoB, all, 15 mins
+
+**Participants**
+
+Tina Tsou, TikTok
+
+Yuhong Liu, SCU
+
+Mike Bursell, LF CCC
+
+Liang Cheng, eBay
+
+Sunit Randhawa, CyberArk
+
+Emanuele Ragnoli, IBM
+
+Flynn Yuan
+
+Mingshen Sun, TikTok
+
+Ning Bao, TikTok
+
+Zhou Li, UCI
 
 </details>
 
