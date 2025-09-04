@@ -63,7 +63,7 @@ Liang Cheng, eBay
 
 Sunit Randhawa, CyberArk
 
-Emanuele Ragnoli, IBM
+Emanuele Ragnoli, Probably
 
 Flynn Yuan
 
