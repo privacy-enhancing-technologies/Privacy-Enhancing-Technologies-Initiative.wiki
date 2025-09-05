@@ -75,6 +75,49 @@ Zhou Li, UCI
 
 Jamilu Abdullahi, Abu Dhabi Commercial Bank
 
+**Meeting Summary**
+**Quick Recap**
+
+The Path Initiative technical meeting began with the announcement of new TSC members and covered various agenda items including compliance updates, paperwork reviews, and community health studies. The team discussed concerns about the Privacy-Enhancing Technologies initiative document and worked on defining a clear problem statement to guide the initiative effectively. The conversation ended with presentations on synthetic data generation frameworks, code donation plans to the Linux Foundation, and TSC approvals of new projects and community housekeeping documents.
+
+**Next Steps**
+
+Mike to write a brief framework for a technical problem statement for the PET initiative and share it with the group early next week.
+Liang and Professor Liu to send the SynEval project materials to the mailing list as a record of the approved code contribution.
+Tina to discuss with Linux Foundation about the code donation process for the SynEval project and communicate requirements back to Liang and Professor Liu.
+Tina to change the community health documents from private to public.
+Emanuele to fix his Zoom display name that incorrectly shows "IBM" in brackets.
+
+**Summary**
+
+**Path Initiative Technical Meeting Updates:**
+
+The technical meeting of the Path Initiative began with the announcement of new TSC members, Emanuele and Liang, who were elected for the 2025-2026 term. Tina led the meeting and discussed the agenda items, including the compliance statement update, which Hirooub was unable to attend and will address next time. The team reviewed the paperwork for sync eval from eBay and SCU and discussed the community health studies for review. Sunit encountered an issue accessing a webpage due to potential firewall restrictions, and James was identified as the person responsible for resolving this.
+
+**Refining PET Initiative Document:**
+
+The team discussed concerns about the current state of a document meant to guide the Privacy-Enhancing Technologies (PET) initiative. Mike expressed that the document lacks a clear problem statement and is too narrative in nature, focusing more on domains rather than solutions or technologies. James suggested categorizing technologies by their typical use in end-to-end systems, while Emanuele compared it to the Linux Foundation's Confidential Computing Consortium (CCC) and questioned the document's purpose. The group agreed that before proceeding further, they need to clarify the document's intended purpose and determine what the first essential document should be to guide the initiative effectively.
+
+**Privacy and Technology Problem Statement:**
+
+The group discussed the need to define a technical problem statement for an initiative aimed at closing the gap between privacy regulations and technology. Liang explained that the initiative seeks to address evolving privacy regulations and enhance technology to balance data quality and privacy preservation. Mike offered to draft a simple problem statement outlining key issues, domains, and technologies without overcomplicating categorization. Mingshen confirmed that the existing document was a brainstorming tool and emphasized the need to abstract key challenges to form a focused problem statement.
+
+**Warranty Document and Framework Collaboration:**
+
+The team discussed a warranty document that Mike will revise, with plans to share it early next week and potentially meet with Ming Shen at the AI Infrastructure Summit in California. Yuhong Liu from Santa Clara University presented a document about a framework collaboration with eBay, which Tina requested to be shared with the team via email. The conversation ended with Yuhong preparing to share their screen to give a high-level overview of their project.
+
+**Synthetic Data Evaluation Framework:**
+
+The team presented a comprehensive evaluation framework for synthetic data generation, focusing on four aspects: statistical similarity to original data, utility for downstream applications, diversity to address underrepresented groups, and privacy protection. They have developed over 150 quantitative metrics and made the code available on Github, with a paper uploaded to archive. The project, sponsored by eBay and Colorado University, is open to external collaborations and aims to attract more stakeholders from companies interested in synthetic data privacy protection. The team is currently working on consolidating the 150 metrics into a single indicator and seeking industry input on the most useful metrics.
+
+**Linux Code Donation Discussion:**
+
+The team discussed donating code to the Linux Foundation, with Liang explaining that the current code is hosted by Santa Clara University and will be moved to the Linux Foundation while remaining under MIT 2.0 license. Mike clarified that a full donation would require more than just forking the code, including transferring GitHub admin rights and addressing branding/IP considerations, and suggested consulting with the Linux Foundation about their specific requirements. Tina confirmed that both Ning Bao and the foundation are comfortable with the contribution process, though they found it somewhat strict, and agreed to discuss the donation details further with the Linux Foundation.
+
+**TSC Approves New Code Contribution Proposal:**
+
+The Technical Steering Committee (TSC) approved a new code contribution proposal, with all voting members present and voting in favor. Mingshen requested that the proposal be shared on the mailing list to inform those not in the call. The TSC also reviewed and approved several community housekeeping documents, including updates to the code of conduct, contributing guidelines, and security policies. The team discussed a 90-day contributor growth plan and agreed to make some documents public.
+
 </details>
 
 <details>
