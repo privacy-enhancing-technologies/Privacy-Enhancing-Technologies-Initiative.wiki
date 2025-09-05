@@ -65,7 +65,7 @@ Sunit Randhawa, CyberArk
 
 Emanuele Ragnoli, Probably
 
-Flynn Yuan
+Flynn Yuan, SCU
 
 Mingshen Sun, TikTok
 
