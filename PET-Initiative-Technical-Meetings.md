@@ -33,6 +33,8 @@ Thursday, Sep 18, 10:00 America/Los_Angeles
 
 1. Presentation about AI supply chain provenance, Marcela Melara, Marcin Spoczynski, Intel, 30 mins
 
+2. Problem Statement from Compliance, Kirubhakaran Vyravan, Sunoco， 10 mins
+
 </details>
 
 <details>
@@ -78,7 +80,7 @@ Jamilu Abdullahi, Abu Dhabi Commercial Bank
 **Meeting Summary**
 **Quick Recap**
 
-The Path Initiative technical meeting began with the announcement of new TSC members and covered various agenda items including compliance updates, paperwork reviews, and community health studies. The team discussed concerns about the Privacy-Enhancing Technologies initiative document and worked on defining a clear problem statement to guide the initiative effectively. The conversation ended with presentations on synthetic data generation frameworks, code donation plans to the Linux Foundation, and TSC approvals of new projects and community housekeeping documents.
+The PET Initiative technical meeting began with the announcement of new TSC members and covered various agenda items including compliance updates, paperwork reviews, and community health studies. The team discussed concerns about the Privacy-Enhancing Technologies initiative document and worked on defining a clear problem statement to guide the initiative effectively. The conversation ended with presentations on synthetic data generation frameworks, code donation plans to the Linux Foundation, and TSC approvals of new projects and community housekeeping documents.
 
 **Next Steps**
 
