@@ -47,6 +47,22 @@ When submitting a subproject proposal to the mailing list, please structure your
 | Names of initial committers      | Identify the individuals who will serve as initial maintainers or committers, especially if they differ from the proposal submitters.                                |
 | Additional considerations         | Include any other information the TSC should consider, such as security posture, community governance or planned roadmap.                                            |
 
+**Uploading Approved Code**
+
+Once the Technical Steering Committee (TSC) has formally approved your proposal (see steps 1–3 in the basic contribution process, follow these steps to upload your code and transition it into an official PET Initiative subproject:
+
+1. Coordinate repository creation – Work with the TSC to set up a new repository under the PET Initiative’s GitHub organization. If your code already exists in another repository, arrange either to transfer ownership or to push a clean import into the new repository. Ensure the project name aligns with the one described in your proposal.
+
+2. Add licensing and legal files – Before uploading code, confirm that every file includes the proper SPDX license identifier and that the repository contains the agreed‑upon license (e.g., Apache‑2.0). Include copies of the Contribution Agreement and any additional legal documents referenced in the PET Initiative’s governance materials.
+
+3. Prepare documentation – Provide a comprehensive README.md that describes what the code does, its origin, and how it supports the PET Initiative mission. Include build instructions, usage examples, and clear contribution guidelines with DCO sign‑off requirements. A CONTRIBUTING.md file should explain how new contributors can participate.
+
+4. Push the initial code – Use Git (command line, GitHub CLI or web UI) to commit and push the code to the new repository. Tag the initial commit (e.g., v0.1.0-initial) and include a Signed‑off‑by line in the commit message to certify you have the right to contribute. If transferring an existing repository, GitHub provides a transfer ownership feature.
+
+5. Set up continuous integration and security – Work with the PET Initiative infrastructure team to configure CI pipelines that enforce coding standards, run tests, and scan for vulnerabilities. Leveraging Linux Foundation tools (such as LFX Security) helps ensure compliance with open‑source best practices.
+
+6. Ongoing maintenance – After upload, committers are responsible for triaging issues, reviewing pull requests, and engaging the community via the mailing list and bi‑weekly technical meetings. Keep documentation current and align future development with the PET Initiative’s mission, as emphasised in the proposal template.
+
 **# Additional Guidance and Resources**
 
 - Community collaboration.  The PET Initiative thrives on open collaboration.  New contributors are encouraged to introduce themselves on the mailing list, discuss design ideas and participate in working groups.  You can also engage via GitHub by opening issues or submitting pull requests.
