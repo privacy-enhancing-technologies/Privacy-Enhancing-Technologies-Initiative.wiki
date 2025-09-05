@@ -78,6 +78,7 @@ Zhou Li, UCI
 Jamilu Abdullahi, Abu Dhabi Commercial Bank
 
 **Meeting Summary**
+
 **Quick Recap**
 
 The PET Initiative technical meeting began with the announcement of new TSC members and covered various agenda items including compliance updates, paperwork reviews, and community health studies. The team discussed concerns about the Privacy-Enhancing Technologies initiative document and worked on defining a clear problem statement to guide the initiative effectively. The conversation ended with presentations on synthetic data generation frameworks, code donation plans to the Linux Foundation, and TSC approvals of new projects and community housekeeping documents.
