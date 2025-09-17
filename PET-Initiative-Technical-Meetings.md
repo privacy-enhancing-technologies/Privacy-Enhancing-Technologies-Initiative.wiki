@@ -121,6 +121,10 @@ The team discussed donating code to the Linux Foundation, with Liang explaining 
 
 The Technical Steering Committee (TSC) approved a new code contribution proposal, with all voting members present and voting in favor. Mingshen requested that the proposal be shared on the mailing list to inform those not in the call. The TSC also reviewed and approved several community housekeeping documents, including updates to the code of conduct, contributing guidelines, and security policies. The team discussed a 90-day contributor growth plan and agreed to make some documents public.
 
+**Meeting Recordings**
+
+https://zoom.us/rec/play/W1HRpufeqAYLwpq_tBl4sO6qLL1ZkT3jLC7kknaq0sHcrygoSZTOR2ml_7PsU-Q1se4yLllSlHnCeyHT.15KATUXoAXRue9oO?eagerLoadZvaPages=sidemenu.billing.plan_management&accessLevel=meeting&canPlayFromShare=true&from=share_recording_detail&continueMode=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Fzoom.us%2Frec%2Fshare%2FlrzcQ-b4gZUgoU1ZAd5eshMqhFjn38JhfAGY_sEQf4oJnWk47_8irtTubSHKkdRn.xRvdwVLbap5X4aJK
+
 </details>
 
 <details>
