@@ -41,6 +41,28 @@ Thursday, Sep 18, 10:00 America/Los_Angeles
 
 5. AoB, all, 5 mins
 
+**Participants**
+
+Tina Tsou, TikTok
+
+Liang Cheng, eBay
+
+Marcela Melara, Intel
+
+Ben Cerchio, Secludy
+
+Danyu Sun, UCI
+
+Flynn, SCU
+
+Jamilu Abdullahi, Abu Dhabi Commercial Bank
+
+Kirubhakaran Vyravan, Sunoco
+
+Ming, Secludy
+
+Mingshen Sun, TikTok
+
 </details>
 
 <details>
