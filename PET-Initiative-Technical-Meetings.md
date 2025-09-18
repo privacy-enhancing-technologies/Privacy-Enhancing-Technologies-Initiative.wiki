@@ -35,6 +35,10 @@ Thursday, Sep 18, 10:00 America/Los_Angeles
 
 2. Problem Statement from Compliance, Kirubhakaran Vyravan, Sunoco， 10 mins
 
+3. SynEval technical issues discussion, all, 15 mins, https://github.com/privacy-enhancing-technologies/SynEval/issues
+
+4. AoB, all, 5 mins
+
 </details>
 
 <details>
