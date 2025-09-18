@@ -33,7 +33,7 @@ Thursday, Sep 18, 10:00 America/Los_Angeles
 
 1. Presentation about AI supply chain provenance, Marcela Melara, Marcin Spoczynski, Intel, 30 mins
 
-2. Problem Statement from Compliance, Kirubhakaran Vyravan, Sunoco， 10 mins
+2. Problem Statement from Compliance, Kirubhakaran Vyravan, Sunoco, 10 mins
 
 3. SynEval technical issues discussion, all, 10 mins, https://github.com/privacy-enhancing-technologies/SynEval/issues
 
