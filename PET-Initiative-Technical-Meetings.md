@@ -65,6 +65,64 @@ Mingshen Sun, TikTok
 
 Mike Bursell, CCC
 
+**Meeting Summary**
+
+**Quick Recap**
+
+The meeting began with introductions and presentations from various participants including Ben and Ming from Seclude discussing differentially private synthetic data, and Marcin and Marcela from Intel Labs presenting their work on AI supply chain security and the Atlas framework for model transparency. The team discussed technical aspects of their security solutions including ML pipeline vulnerabilities, model integrity frameworks, and the development of Atlas with its various components for provenance tracking and verification. The conversation ended with discussions about technical issues in codebases, repository access, and potential collaboration opportunities, including regulatory compliance challenges in the energy industry.
+
+**Next Steps**
+
+Marcela and Marcin to upload their Atlas Framework presentation slides to the wiki for easier access.
+UCI team to upload their NetDP presentation to the wiki.
+Kirubhakaran to update the technical problem statement document with his perspectives on regulatory compliance challenges.
+Flynn to address and submit pull requests for the 7 issues in the SineWave repository.
+Danyu to fix the 8 issues in the NetDP Sync repository.
+Marcela and Marcin to check with Vinxi from Google about potential collaboration on provenance statements.
+Marcela and Marcin to consider contributing the Atlas adapting module to the PET initiative.
+
+**Summary**
+
+**AI Security and Privacy Innovations:**
+
+The meeting began with introductions, including new participants Ben and Ming from Seclude, who presented their work on differentially private synthetic data for AI models. Marcin and Marcela from Intel Labs then introduced themselves and their research on AI supply chain security and provenance tracking. Marcela was set to present on their open framework called Atlas for end-to-end machine learning model transparency, focusing on stakeholder needs and their approach to achieving model integrity.
+
+**ML Pipeline Security Vulnerabilities:**
+
+Marcin presented on ML pipeline vulnerabilities and security risks in AI model workflows. He explained the standard ML pipeline process from raw data through model training, foundation model storage, fine-tuning, and deployment. Marcin highlighted several security concerns including data poisoning, compromised service providers, malicious model uploads to repositories, unverified model provenance, and vulnerabilities in outsourced training processes and authenticated model artifacts. The presentation was cut off as Mingshen raised a question about the slides.
+
+**Model Privacy and Safety Foundations:**
+
+Mingshen highlighted privacy and safety risks in model training and inference, including data source verification, anonymization, and trust and safety evaluation. Marcin acknowledged these concerns and explained that while current implementation focuses on system integrity and provenance, future capabilities can be built to address privacy and safety risks. Marcela emphasized the importance of starting with integrity and provenance as a foundation for demonstrating other model properties, aligning with regulatory requirements for transparency and evidence.
+
+**Model Integrity Frameworks Overview:**
+
+Marcela discussed the current state of model integrity frameworks, highlighting the use of digital signatures through formats like Intoto and transparency logs like SigStore. She explained the need for addressing provenance and integrity in machine learning models, focusing on transparency and cryptographic auditing. Marcela also mentioned the Atlas Framework's role in addressing stakeholder needs, particularly for model producers and ML-as-a-service providers, while noting that privacy, safety, and model quality are additional properties that should be built on top of provenance and integrity.
+
+**Atlas: Provenance and Security Framework:**
+
+Marcin explained the development of Atlas, which includes two preliminary building blocks: C2PA (Coalition for Content Provenance and Authenticity) for tracking content modifications and a hardware foundation using Intertrust domain extension for memory encryption and integrity. He outlined three models within Atlas: a provenance model for tracking artifacts and generating metadata, a verification model for cross-validation of signatures and manifests, and a security foundation leveraging Intertrust for stack integrity and attestation. Marcela began to summarize how these components work together to provide end-to-end lifecycle transparency, though her full explanation was cut off at the end of the transcript.
+
+**Atlas TDX Trust Implementation Overview:**
+
+Marcela explained the implementation of Atlas prominence modules running alongside pipelines within Intel TDX VMs for hardware-based trust, with monitoring and signed metadata collection stored in transparency logs. Marcin added that they currently have examples using MNIST and BERT models, with plans to expand to more LLM fine-tuning pipelines, though additional testing framework iterations are needed. The team confirmed they train and run inference models using FHI from Microsoft, focusing on smaller models for efficiency, and store verification proofs for test processes.
+
+**Privacy-Proof Machine Learning Solutions:**
+
+Liang asked about the relationship between synthetic data generation and privacy, and Marcin explained how cryptographic methods and hardware like Intel's can be used to prove data integrity and protect privacy during machine learning model training. Marcin and Marcela discussed how their solution can provide assurance through hardware attestation and provenance tracking, though additional layers would be needed for complete confidentiality when transmitting data between different systems. Marcin positioned their current implementation as a proof of concept rather than a full product, with potential use cases including model verification in public cloud environments and fine-tuning models for different departments, particularly in edge computing scenarios.
+
+**Atlas Security Integration Discussion:**
+
+The team discussed the integration of Atlas, a security solution, with Google Cloud and TDX models. Marcin and Marcela explained that while the current implementation focuses on CPUs and supports TDX, it can also function as a software-based solution without hardware support. They clarified that the solution currently only supports TDX but could be extended to support other hardware security modules. The discussion also touched on the differences between TDX and Intel SGX, with Marcela noting that TDX's VM-level granularity makes it more suitable for their use case than SGX's process-level approach. Tina suggested exploring collaboration with the OpenSSF and potentially contributing code to the PET initiative.
+
+**Regulatory Compliance Challenges in Energy:**
+
+Kirubhakaran, representing Sunoco in the energy industry, shared his perspective on regulatory compliance challenges, emphasizing the importance of balancing public rights, regulatory frameworks, and business needs. He highlighted issues such as evolving technology outpacing regulations, data silos, overlapping requirements due to global regulations, and the impact of legacy systems on compliance and transparency. Kirubhakaran expressed his willingness to engage in discussions and provide insights to help address these challenges.
+
+**Codebase Review and Issue Resolution:**
+
+The team discussed technical issues in two codebases, with Liang and Flynn reviewing 7 issues in one repository and Danyu reviewing 8 issues in another. Tina assigned all identified issues to the respective team members for resolution through pull requests. The team also discussed uploading presentation slides to the wiki for easier access, and there was a brief discussion about repository access issues that were later resolved.
+
 </details>
 
 <details>
