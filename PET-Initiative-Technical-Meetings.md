@@ -32,7 +32,7 @@ Thursday, Oct 2, 10:00 America/Los_Angeles
 
 1. SynEval technical issues resolution, all, 10 mins, https://github.com/privacy-enhancing-technologies/SynEval/issues
 
-2. NetDPSyn technical issues resolution, all, 10 mins, hhttps://github.com/privacy-enhancing-technologies/NetDPSyn/issues
+2. NetDPSyn technical issues resolution, all, 10 mins, hhttps://github.com/privacy-enhancing-technologies/NetDPSyn/issues 
 
 3. Presentation on Problem Statement from Compliance, Kirubhakaran Vyravan, Sunoco, 10 mins
 
