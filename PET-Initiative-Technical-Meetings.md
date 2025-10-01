@@ -27,6 +27,7 @@ Meeting Passcode: 002318
 <details>
 <summary>Technical meeting #9</summary>
 Thursday, Oct 2, 10:00 America/Los_Angeles
+
 **Agenda**
 
 1. SynEval technical issues resolution, all, 10 mins, https://github.com/privacy-enhancing-technologies/SynEval/issues
