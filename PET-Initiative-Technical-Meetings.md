@@ -36,6 +36,26 @@ Thursday, Oct 2, 10:00 America/Los_Angeles
 
 3. Presentation on Problem Statement from Compliance, Kirubhakaran Vyravan, Sunoco, 10 mins
 
+**Participants**
+
+Tina Tsou, TikTok
+
+Ben Cerchio, Secludy
+
+Kirubhakaran Vyravan, Sunoco
+
+Danyu Sun, UCI
+
+Emanuele Ragnoli, Provably
+
+Jamilu Abdullahi, Abu Dhabi Commercial Bank
+
+Liang Cheng, eBay
+
+Mingshen Sun, TikTok
+
+Yuanye Feng, SCU
+
 
 </details>
 
