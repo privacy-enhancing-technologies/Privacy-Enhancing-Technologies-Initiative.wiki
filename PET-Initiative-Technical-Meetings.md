@@ -72,7 +72,7 @@ Mike and Mingshen to restructure the problem statement.
 Ben and Kirubha to work on incorporating energy industry requirements into the technical problem statement.
 Neetu and Liang to discuss further development of SyncEval to meet retail, e-commerce, and fintech requirements.
 Ben, Tina, and Liang to meet to discuss how SyncEval benchmark can be used together with cybersecurity.
-Danyu to explore synergy between NetDPC and OpenDP, potentially contacting James .
+Danyu to explore synergy between NetDPSyn and OpenDP, potentially contacting James .
 Emanuele to present on verifiable databases on October 30th.
 Emanuele to present on privacy budgets in mid-November.
 Yefeng to continue addressing any new issues discovered in SyncEval.
@@ -85,15 +85,15 @@ Kirubha, a new member in the privacy compliance space, presented her approach to
 
 **Energy Industry Regulatory Compliance Challenges:**
 
-Kirubha discussed the challenges of navigating regulations in the energy industry, highlighting how regulatory frameworks and stakeholder perspectives shape operational practices. She emphasized the need for a proactive compliance strategy in a global and digital environment, advocating for a privacy-first culture to address consumer expectations and operational challenges. Tina acknowledged Kirubha's insights and shared her recent interaction with a manager from PG&E, which provided additional context on the complexities of the energy industry.
+Kirubha discussed the challenges of navigating regulations in the energy industry, highlighting how regulatory frameworks and stakeholder perspectives shape operational practices. He emphasized the need for a proactive compliance strategy in a global and digital environment, advocating for a privacy-first culture to address consumer expectations and operational challenges. Tina acknowledged Kirubha's insights and shared her recent interaction with a manager from PG&E, which provided additional context on the complexities of the energy industry.
 
 **Privacy Harmonization and Technology Integration:**
 
-Kirubha discussed privacy and regulatory perspectives, emphasizing the need for harmonization and stakeholder involvement in rulemaking processes. She highlighted the challenges of legacy systems and the importance of viewing privacy as a business enabler. The group discussed how privacy-enhancing technologies could benefit industries like energy, and Ben shared his company's work in differential privacy. Tina encouraged Kirubha and Ben to collaborate on incorporating these ideas into a problem statement for the technical project.
+Kirubha discussed privacy and regulatory perspectives, emphasizing the need for harmonization and stakeholder involvement in rulemaking processes. He highlighted the challenges of legacy systems and the importance of viewing privacy as a business enabler. The group discussed how privacy-enhancing technologies could benefit industries like energy, and Ben shared his company's work in differential privacy. Tina encouraged Kirubha and Ben to collaborate on incorporating these ideas into a problem statement for the technical project.
 
-**SynEval and NetDPTrace Resolutions:**
+**SynEval and NetDPSyn Resolutions:**
 
-The team discussed the resolution of technical issues related to SyncEval and NetDPTrace. Yefeng explained that he had closed seven issues, including fixing installation problems, adding unit tests, and implementing GPU configuration options. The team agreed to use the Sync eval framework to address real-world problems, with potential use cases in New Zealand and within the company. Danyu presented solutions for eight issues in Net DPC, including fixing code typos and updating installation instructions. The discussion concluded with Tina emphasizing the importance of collaboration between organizations and encouraging further integration of industry experience into the projects.
+The team discussed the resolution of technical issues related to SyncEval and NetDPSyn. Yefeng explained that he had closed seven issues, including fixing installation problems, adding unit tests, and implementing GPU configuration options. The team agreed to use the SyncEval framework to address real-world problems, with potential use cases in New Zealand and within the company. Danyu presented solutions for eight issues in Net DPC, including fixing code typos and updating installation instructions. The discussion concluded with Tina emphasizing the importance of collaboration between organizations and encouraging further integration of industry experience into the projects.
 
 **OpenDP and Synthetic Data Solutions:**
 
