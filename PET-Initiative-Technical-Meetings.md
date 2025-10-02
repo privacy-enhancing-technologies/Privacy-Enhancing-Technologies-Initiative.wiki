@@ -56,6 +56,8 @@ Mingshen Sun, TikTok
 
 Yuanye Feng, SCU
 
+Neetu Jain, JP Morgan Chase
+
 
 </details>
 
