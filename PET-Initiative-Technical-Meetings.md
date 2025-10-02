@@ -34,7 +34,7 @@ Thursday, Oct 2, 10:00 America/Los_Angeles
 
 2. NetDPSyn technical issues resolution, all, 10 mins, hhttps://github.com/privacy-enhancing-technologies/NetDPSyn/issues 
 
-3. Presentation on Problem Statement from Compliance, Kirubhakaran Vyravan, Sunoco, 10 mins
+3. Presentation on Problem Statement from Compliance, Kirubhakaran Vyravan, Sunoco, 10 mins, https://docs.zoom.us/doc/i2AsFg-VQzylHWlbkl9DMw
 
 **Participants**
 
