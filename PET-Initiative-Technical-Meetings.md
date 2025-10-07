@@ -64,7 +64,7 @@ Mike Bursell, CCC
 
 **Quick Recap**
 
-The meeting began with Kirubha introducing his approach to simplify compliance discussions in the privacy space, sharing her background and discussing regulatory challenges in the energy industry. The team then reviewed technical issues from a previous meeting and discussed various privacy and regulatory perspectives, including the importance of harmonization and stakeholder involvement in rulemaking processes. The session concluded with updates on ongoing projects and upcoming presentations, including discussions on synthetic data generation, pseudonymization versus anonymization techniques, and various action items related to restructuring problem statements and exploring synergies between different initiatives.
+The meeting began with Kirubha introducing his approach to simplify compliance discussions in the privacy space, sharing his background and discussing regulatory challenges in the energy industry. The team then reviewed technical issues from a previous meeting and discussed various privacy and regulatory perspectives, including the importance of harmonization and stakeholder involvement in rulemaking processes. The session concluded with updates on ongoing projects and upcoming presentations, including discussions on synthetic data generation, pseudonymization versus anonymization techniques, and various action items related to restructuring problem statements and exploring synergies between different initiatives.
 
 **Next Steps**
 
