@@ -28,6 +28,8 @@ Meeting Passcode: 002318
 <summary>Technical meeting #11</summary>
 Thursday, Oct 30, 10:00 America/Los_Angeles
 
+**Agenda**
+1. Presentation by David Zagardo @ Secludy AI: Advancing Tabular Data Synthesis: Setting the Standard for Privacy-Preserving Synthetic Data Evaluation at Scale
 </details>
 
 <details>
