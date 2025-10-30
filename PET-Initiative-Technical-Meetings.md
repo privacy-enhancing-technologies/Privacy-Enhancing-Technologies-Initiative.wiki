@@ -66,40 +66,53 @@ Quick Recap
 The team discussed a new technical problem statement framework for Privacy Enhancing Technologies (PETs), focusing on regulatory considerations, domain applications, and the need for open source collaboration. They explored various sectors where PETs could be useful and debated the structure of a problem statement, with Mingshen suggesting a domain-based approach and Mike emphasizing the importance of clarifying the initiative's intended audience. The conversation ended with discussions about technology domains, problem statements, and codebase updates, including membership inference assessment and potential collaborations with other researchers.
 
 Next Steps
+
 Mingshen to create a questionnaire using LFX and send it to the mailing list to gather feedback on domains, sectors, technologies of interest, and problems to solve in PET.
 All participants to review and contribute to the problem statement document by adding information to the technology sections and providing comments.
 David to collaborate with Yefeng on the Cineval repository pull requests to fix the torch import issues and clarify the membership inference metric.
 Mike and Mingshen to schedule a chat next week to discuss the problem statement further.
 Mingshen to send out an email requesting agenda items for the next meeting and prepare a schedule.
+
 Summary
+
 Technical Problem Statement Framework:
+
 Mike presented a new technical problem statement framework, which Mingshen suggested adding background context to, including Ming Shen's point about including how they arrived at the current situation.
 
 Understanding Privacy Enhancing Technologies:
+
 Mike discussed the complexities of regulatory and compliance issues, as well as the distinction between technologies and domains in their field. He emphasized the importance of open source, especially in light of their involvement with the Linux Foundation. Mike outlined various sectors where privacy enhancing technologies (PETs) are particularly useful and listed key technologies associated with PETs, such as differential privacy and secure multi party computation. He concluded by suggesting the need for brief descriptions of each technology to aid understanding and further exploration.
 
 PET Problem Statement Discussion:
+
 The team discussed the structure and content of a problem statement for PET (Privacy Enhancing Technology) adoption. They debated whether to focus on domain specific problems, technical aspects, or regulatory considerations, with Mingshen suggesting a domain-based approach. Mike emphasized the need to clarify who the initiative is intended to help, as this would influence the problem statement's focus. They explored potential areas of interest, including technical development, deployments, standards, and regulatory engagement. Mike shared his experience with the Confidential Computing Consortium and suggested starting with open source projects before expanding to other areas.
 
 Unifying Privacy-Enhancing Technologies Approach:
+
 The meeting focused on discussing the challenges and opportunities related to the adoption and development of Privacy-Enhancing Technologies (PETs). Mike highlighted the need for alignment among manufacturers, open-source companies, and technology suppliers to create a unified approach to PETs, emphasizing the importance of matching goals and resource allocation. Mingshen noted the lack of standardized technology and formal protocols, such as differential privacy, which hinders widespread adoption. Both participants agreed on the necessity of organizing a community to develop a unified architecture, reference implementation, and regulatory endorsement, while addressing the challenges faced by suppliers and users.
 
 Enhancing Stakeholder Input for Problem Statement:
+
 Mike and Mingshen discussed the need for more diverse input to develop a comprehensive problem statement, emphasizing the importance of gathering perspectives from various stakeholders. Mike suggested using a mailing list or Slack for broader engagement and proposed that contributors should focus on suggesting rather than editing to allow the document to evolve. He also encouraged experts to contribute paragraphs on their areas of expertise in confidential computing and requested that they include their names. Tony pointed out the lack of edit access for the document, which Mike immediately addressed by fixing the issue.
 
 Expanding PETs Applications Across Sectors:
+
 The team discussed privacy enhancing technologies (PETs) and their applications across various sectors. They agreed to add blockchain and e-commerce as domains where PETs are used, with Liang highlighting the importance of trust in e-commerce transactions. Mike acknowledged the significance of these additions and encouraged further suggestions from the team. David mentioned that banking and financial services were already covered under banking and privacy.
 
 Technology Domains Review Discussion:
+
 The team discussed a document outlining technology domains and problem statements, with Mike requesting everyone to review and add comments, particularly in the designated sections. Mingshen proposed using Linux Foundation tools to distribute a questionnaire to gather community input on domain interests and problem areas. Mike agreed to this approach and mentioned he would be available for a chat with Mingshen next week. David briefly mentioned opening pull requests on the SynEval repository, but the discussion was cut short as the conversation ended.
 
 Codebase Updates and Dependency Fixes:
+
 David discussed updates to a codebase, addressing issues with Torch imports and library dependencies. He explained changes made to enable lazy importing and fix errors in the run.py, utility, fidelity, privacy, and diversity files. David also mentioned a README update to correct a repository link, ensuring users have the necessary setup files to get started.
 
 Distributional Drift for Privacy Metrics:
+
 David suggested reframing the current membership inference assessment as a distributional drift metric that measures utility rather than privacy risk, particularly for models trained with differential privacy. Liang acknowledged this feedback and mentioned that the PR is ready, with plans for the PD students to reach out to David for further collaboration. They discussed the challenges of explaining and implementing membership inference attacks (MIA) and agreed to explore new metrics or terminology to better capture privacy risks.
 
 Team Collaboration and Meeting Planning:
+
 The team discussed connecting with Carlini and Kobe Neeson for potential collaboration, with Liang suggesting using the Slack channel for real-time communication. Mingshen mentioned they would send out an email to set the agenda for the next meeting and prepare a schedule. Yefeng, who missed part of the meeting due to a school conference, was advised to review the video recording and contact Ian regarding compiling errors and terminology in the MIA verification request. Mingshen confirmed that the meeting would be recorded and the video would be published on the Marinista page, with Zoom summarizing the minutes for distribution.
 
 **Meeting Recording**
