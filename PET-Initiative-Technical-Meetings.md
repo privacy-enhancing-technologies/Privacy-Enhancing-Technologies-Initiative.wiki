@@ -30,6 +30,25 @@ Thursday, Oct 30, 10:00 America/Los_Angeles
 
 **Agenda**
 1. Presentation by David Zagardo @ Secludy AI: Advancing Tabular Data Synthesis: Setting the Standard for Privacy-Preserving Synthetic Data Evaluation at Scale
+
+**Participants**
+
+Ben Cerchio
+
+David Zagardo
+
+Emanuele Ragnoli
+
+Liang Cheng
+
+Mingshen Sun
+
+Sally
+
+Tony
+
+Yefeng Yuan
+
 </details>
 
 <details>
