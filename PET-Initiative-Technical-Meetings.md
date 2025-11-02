@@ -39,15 +39,68 @@ David Zagardo
 
 Emanuele Ragnoli
 
+JAMILU ABDULLAHI
+
 Liang Cheng
 
 Mingshen Sun
+
+Pedro
 
 Sally
 
 Tony
 
 Yefeng Yuan
+
+**Meeting Summary**
+
+Quick Recap
+The team reviewed experimental results comparing differential privacy approaches for time series data analysis, with window level DP showing superior utility while maintaining perfect privacy scores. David demonstrated new interactive HTML dashboards and discussed the implementation of synthetic data generation using diffusion models, including plans for handling multiple interconnected tables and addressing privacy concerns. The group concluded by discussing code contributions to open source repositories, exploring potential collaborations, and establishing plans for further development of the dashboard framework and synthetic data evaluation tools.
+
+Next Steps
+David: Clean up dashboard code and prepare it for PR in the next few days
+Yefeng: Create a new issue for the linting tasks that need to be updated to make all tests pass
+Liang: Create a new issue in SynEval for the work on getting all tests to pass
+David: Check if synthetic data can be shared with Yefeng for evaluation testing and get back to Yefeng
+Yefeng: Test the synthetic data provided by David to reproduce the scores
+Ben: Send Slack channel invite to Dave
+Tony: Post meeting topics in Slack channel or mailing list before future meetings
+
+Summary
+
+SynEval DP Experiment Results:
+
+Dave presented results from experiments using SynEval pipeline with time series data, comparing row-level and window-level differential privacy approaches. The experiments showed that window-level DP provided significantly better utility than row-level DP, especially at lower epsilon values, while both approaches achieved perfect privacy scores. Dave also demonstrated new interactive HTML dashboards that compile various metrics and will be contributed to the codebase as a PR.
+
+Differential Privacy in Time Series:
+
+David explained the use of time series synthetic data in differential privacy, highlighting the importance of windowing processes in capturing temporal dependencies and the need for careful calibration of noise to ensure privacy guarantees. He noted that models seeing the dataset multiple times per epoch could affect privacy, and traditional noise calibration is based on a single pass over the data. Liang requested access to the slides for context on the use case, and David agreed to share them.
+
+Diffusion Models and Data Structure:
+
+David explained they were using diffusion models to train on a dataset of 3,000 rows, divided into windows of approximately 24 rows each, with the ability to batch large numbers of windows. Liang inquired about handling multiple interconnected tables using foreign keys, to which David acknowledged this was a complex problem they were developing a solution for. Yefeng questioned about the windowed data structure and noted concerns about diversity and privacy scores being over 100%, prompting David to clarify they were using a utility model with specific privacy and diversity matrices.
+
+Data Analysis and Metrics Review:
+
+David and Yefeng discussed the metrics and data types used in their analysis, confirming that all columns are continuous. Yefeng identified the need to explore time series data use cases and investigate why diversity metrics exceed 100%. David suggested that differential privacy might affect the data scaling, and Yefeng requested synthetic data for testing. Liang recommended creating a new issue for further evaluation, and Ben proposed sharing datasets in the repository for easier comparison.
+
+SynEval PR Merge Update:
+
+Yefeng reported that he had merged David's input for the SynEval repo and resolved the PR issues, though some linting tasks remain. Liang instructed Yefeng to create a new issue for fixing all tests, as they need to keep track of the work. David was asked about his plans for contributing the UI to the eval, with Liang suggesting a direction to combine efforts for a higher impact, company-neutral project that could benefit various startups.
+
+Synthetic Data Dashboard Framework:
+
+The team discussed pushing dashboard code to a repository to establish a framework for synthetic data evaluation. Liang emphasized making the code open and company-neutral, while Ben highlighted the importance of robust frameworks for synthetic data development. Yefeng suggested integrating an interactive frontend into SynEval, allowing users to drag and add local datasets for comprehensive dashboard visualization. David expressed enthusiasm for improving the user experience for non-technical users through a user friendly interface.
+
+Open Source Collaboration Planning:
+
+The team discussed contributing code to open source and prioritizing backend efforts. David plans to clean up code for a PR in the next few days. Yefeng mentioned researching differential privacy checks for text data generation. The group agreed to continue offline discussions through a Slack channel, with Ben offering to send invites to David and Pedro. They also discussed potential future collaborations, including co-authoring papers and open source code contributions.
+
+**Meeting Recording**
+
+https://zoom.us/rec/share/foO6cTxQCR3gfV0-c9aoikDuyF1bDTKu_F1O9knph-M9ghZCqY-swWh4i-1JSR4.G3nEtvrcR-5dVvIW
+
 
 </details>
 
