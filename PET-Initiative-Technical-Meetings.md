@@ -26,11 +26,16 @@ Meeting Passcode: 002318
 
 <details>
 
+<details>
 <summary>Technical meeting #12</summary>
-**Agenda**
-1. Generating Differentially Private Synthetic Videos
-2. Reinforcement Learning-Guided LLM Fine-Tuning for Privacy-Preserving Text Rewriting
 
+**Date:** Thursday, Dec 11, 10:00 America/Los_Angeles  
+
+**Agenda**
+1. Generating Differentially Private Synthetic Videos  
+2. Reinforcement Learning-Guided LLM Fine-Tuning for Privacy-Preserving Text Rewriting  
+
+</details>
 
 <summary>Technical meeting #11</summary>
 Thursday, Oct 30, 10:00 America/Los_Angeles
