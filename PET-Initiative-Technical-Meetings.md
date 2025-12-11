@@ -36,6 +36,8 @@ Meeting Passcode: 002318
 
 </details>
 
+<details>
+
 <summary>Technical meeting #11</summary>
 Thursday, Oct 30, 10:00 America/Los_Angeles
 
