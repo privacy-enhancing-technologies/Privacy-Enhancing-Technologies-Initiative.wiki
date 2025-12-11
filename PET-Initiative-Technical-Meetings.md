@@ -25,6 +25,13 @@ Meeting Passcode: 002318
 [International numbers](https://zoom.us/u/alwnPIaVT)
 
 <details>
+
+<summary>Technical meeting #12</summary>
+**Agenda**
+1. Generating Differentially Private Synthetic Videos
+2. Reinforcement Learning-Guided LLM Fine-Tuning for Privacy-Preserving Text Rewriting
+
+
 <summary>Technical meeting #11</summary>
 Thursday, Oct 30, 10:00 America/Los_Angeles
 
