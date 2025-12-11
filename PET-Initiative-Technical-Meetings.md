@@ -26,7 +26,6 @@ Meeting Passcode: 002318
 
 <details>
 
-<details>
 <summary>Technical meeting #12</summary>
 
 **Date:** Thursday, Dec 11, 10:00 America/Los_Angeles  
